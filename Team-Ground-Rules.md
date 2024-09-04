@@ -1,0 +1,1 @@
+As a team, we have decided to prioritize communication. We have a team group chat in which we discuss important aspects of the project, both before and after class. Additionally, we use our group chat to help and/or inform each other about our individual work.
