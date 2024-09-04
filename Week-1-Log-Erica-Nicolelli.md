@@ -1,1 +1,6 @@
-[weekly-log-template.md](https://github.com/user-attachments/files/16860074/weekly-log-template.md)
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 8/28/24  | Brainstormed ideas individually, created a group, and discussed potential ideas as a group  | IC and OC | 40 |
+| 8/30/24  | Created a group github page, project backlog, and discussed details about our abstract | IC and OC  | 30  |
+| 8/31  | Researched back end tech that all members were confident and comfortable using  | OC | 15  |
+| 9/3/2024  | Collaborated on an abstract and project description | OC | 15  |
