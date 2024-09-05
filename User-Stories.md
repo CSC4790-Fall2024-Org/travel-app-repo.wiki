@@ -8,7 +8,7 @@ As a developer I want there to be a feature where a .edu email must be associate
 
 As a user, I want to create a simple profile which says where I studied, my age, and the name of my abroad program so that I can find people with similar experiences and people can find me.  
 
-### Ability to post a restaurant:  
+### Ability to post
 
 As a study abroad student visiting Rome, I want to find affordable places to eat so that I can enjoy local Italian food on a student’s limited budget. 
 
