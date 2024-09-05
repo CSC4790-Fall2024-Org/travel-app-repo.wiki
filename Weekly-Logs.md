@@ -1,1 +1,0 @@
-Find all weekly logs here
