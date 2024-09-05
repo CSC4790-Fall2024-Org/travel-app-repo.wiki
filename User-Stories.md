@@ -20,6 +20,8 @@ As someone who previously studied abroad, I want to be able to add up to 5 stars
 
 As a study abroad student visiting Rome, I want to find affordable good places to eat so that I can enjoy local Italian food on a student’s limited budget. 
 
+As someone looking for recommendations, I want there to be a location filter so I don't have to look through all cities.
+
 -----------------
 
 ### Additional user stories that will potentially be implemented at a later time 
