@@ -6,6 +6,8 @@
 | 8/30/24  | wrote a short project description | OC | 10 |
 | 8/30/24  | discussed tech stacks, made our team in MS Teams, made our Github Kanban board | IC | 35 |
 | 9/03/24  | worked on the abstract | OC | 70 |
+
+# Week 2 Log - Madison Day
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/4/24  | put release 1 tasks on kanban board | IC  | 20  |
