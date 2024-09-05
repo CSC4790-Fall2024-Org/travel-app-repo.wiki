@@ -1,3 +1,4 @@
+# Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/28/24  | Brainstormed ideas individually, created a group, and discussed potential ideas as a group  | IC and OC | 40 |
