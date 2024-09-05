@@ -1,6 +1,11 @@
+# Week 1 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/28  | Brainstormed ideas alone and with group  | IC/OC  | 40 min|
 | 8/30  | Made team GitHub page and project backlog board  | IC/OC  | 10 min|
 | 8/30  | Researched potential tech stack and talked through pros and cons of certain databases and using react native  | IC  | 25 min|
 | 9/3  | Collaborated on Abstract| OC | 20 min  |
+
+# Week 2 Log:
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
