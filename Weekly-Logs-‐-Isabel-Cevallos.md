@@ -5,3 +5,7 @@
 | 8/28/24  | Started writing abstract | IC and OC | 15 mins |
 | 8/30/24  | Researched and talked about tech for the project | IC | 20 mins |
 | 9/03/24  | Created backlog | OC | 10 mins |
+
+# Week 2 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
