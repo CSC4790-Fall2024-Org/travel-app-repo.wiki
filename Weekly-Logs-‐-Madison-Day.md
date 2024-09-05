@@ -12,6 +12,7 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/4/24  | put release 1 tasks on kanban board | IC  | 20  |
 | 9/4/24  | discussed project abstract with buddy team, planned team mtg, wiki for release 1, chose to do wireframe on figma | IC  | 15  |
+| 9/5/24  | met with team to do user stories, sprint 2 tasks | OC | 90 |
 
 
 ## Obstacles and how I will resolve them
