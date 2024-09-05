@@ -20,6 +20,8 @@ As someone who previously studied abroad, I want to be able to add up to 5 stars
 
 As a study abroad student visiting Rome, I want to find affordable good places to eat so that I can enjoy local Italian food on a student’s limited budget. 
 
+-----------------
+
 ### Additional user stories that will potentially be implemented at a later time 
 
 As a student studying abroad in France, I want housing recommendations from students who have studied abroad in France so that I can find a place to stay when I visit Paris on the weekend that other young adults enjoy staying at. 
