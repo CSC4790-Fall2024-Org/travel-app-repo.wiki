@@ -1,3 +1,4 @@
 # 9/5 Meeting
 
-Notes on User Stories
+We created out user stories and prioritized the shallow trench. 
+We also spoke about story point estimates. 
