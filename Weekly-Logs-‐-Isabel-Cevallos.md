@@ -1,3 +1,4 @@
+# Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/28/24  | Brainstormed ideas, decided specifics and discussed them with team members | IC and OC  | 40 mins  |
