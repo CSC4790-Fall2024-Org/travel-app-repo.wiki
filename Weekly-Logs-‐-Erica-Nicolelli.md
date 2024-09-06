@@ -8,6 +8,6 @@
 # Week 2 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/4/24  | revisited abstract and posted team rules | IC and OC  | 30 |
+| 9/4/24  | revisited abstract and posted on kanban board | IC and OC  | 30 |
 | 9/5/24  | Met with team, finalized our user stories, discussed scope, finalized shallow trench | OC | 90 |
 | 9/6/2024  | started figma, began and completed modelstorm, spoke with buddy team| IC | 40 |
