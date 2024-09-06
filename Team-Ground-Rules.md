@@ -1,1 +1,3 @@
-As a team, we have decided to prioritize communication. We have a team group chat in which we discuss important aspects of the project, both before and after class. Additionally, we use our group chat to help and/or inform each other about our individual work.
+1. As a team, we have decided to prioritize communication. We have a team group chat in which we discuss important aspects of the project, both before and after every class. Additionally, we use our group chat to help and/or inform each other about our individual work.
+2. We are meeting at least once a week outside of class on an agreed day that is planned beforehand.
+3. We will all have individual demonstrable work for every class.
