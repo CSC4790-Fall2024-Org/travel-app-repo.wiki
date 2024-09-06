@@ -6,7 +6,7 @@ For the shallow trench, we will start with just recommendations for food, then e
 
 By nature of our app, our intended users are limited to university students going to study abroad 
 
-To start, we are not going to have the featuring for commenting on recommendations, so people will just make a new recommendation if they want to talk about a place someone has already posted about. 
+To start, we are not going to have the feature for commenting on recommendations, so people will just make a new recommendation if they want to talk about a place someone has already posted about. 
 
 
 # 360 Perspectives
