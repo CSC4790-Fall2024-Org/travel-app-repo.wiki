@@ -19,3 +19,7 @@ To start, we are not going to have the featuring for commenting on recommendatio
 
 # Tech Stack
 
+# Modelstorm
+The client end (user interface) will include JavaScript, CSS, and React Native. The client end will be connected to the server side which is connected to the database containing the user profile and user posts. The relational will be connected to the database and contain cloud Firestore. 
+Tech stack: React Native, Expo Go, Javascript, CSS, Cloud Firestore 
+[Senior Project.pdf](https://github.com/user-attachments/files/16910040/Senior.Project.pdf)
