@@ -11,3 +11,4 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/4/24  | Updated abstract and decided ground rules | IC  | 40 mins  |
 | 9/5/24  | Met with group to work on user stories, shallow trench, and scope. Discussed story point estimates. | OC  | 90 mins  |
+| 9/6/24  | Model-storming, continued on release 1 notes including scope  | IC  | 40 mins  |
