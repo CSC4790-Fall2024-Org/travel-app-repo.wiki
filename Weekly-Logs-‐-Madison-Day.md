@@ -14,6 +14,8 @@
 | 9/4/24  | discussed project abstract with buddy team, planned team mtg, wiki for release 1, chose to do wireframe on figma | IC  | 15  |
 | 9/5/24  | met with team to do user stories, sprint 2 tasks | OC | 90 |
 | 9/6/24  | documented scope on wiki, set up release 1 on wiki, did modelstorm, started figma, discussed tech stack and db | IC | 40 |
+| 9/6/24  | documented tech stack, updated scope documentation | OC | 7 |
+
 
 
 ## Obstacles and how I will resolve them
