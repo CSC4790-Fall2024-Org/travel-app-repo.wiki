@@ -10,5 +10,8 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/4/24  | Modified abstract, and decided ground rules | IC  | 40 mins  |
-| 9/5/24  | Met with group to work on user stories, shallow trench and scope | OC  | 90 mins  |
-| 9/6/24  | Collaborated in Brainstorming model | IC  | 40 mins  |
+| 9/5/24  | Met with group to work on user stories, shallow trench and scope | OC | 90 mins  |
+| 9/6/24  | Collaborated in Brainstorming model, decided scope and main functionality | IC | 40 mins  |
+| 9/6/24  | Started researching about competing apps | OC | 10 mins  |
+
+
