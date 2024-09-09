@@ -12,6 +12,15 @@ To start, we are not going to have the feature for commenting on recommendations
 # 360 Perspectives
 
 # Competing Products
+1. Airbnb, Vrbo: These are apps strictly dedicated to homestays. Any user, regardless of country or region, can find a home or apartment to rent for short- or long-term stays. While Airbnb and Vrbo are extremely popular and useful, they do not inform users about popular attractions or restaurant recommendations. They will inform the client how far a specific home/apartment is from a popular dining area or attraction; however, it fails to elaborate. Additionally, there is no restriction on the type of user.  
+
+2. Yelp, Yahoo Answers, Reddit: This app is dedicated to user posts and comments, which is not completely unlike our app. However, only students can use our app. This way, all user information has been verified and is coming from people of the same age, in university.  
+
+3. Kayak, Skyscanner, Hopper, Rome2Rio: These apps are designed as flight booking and navigation apps. To use, the user identifies their starting and end destinations along with dates. These apps will identify the fastest and cheapest routes for the user to take, give their inputs. There is no section in any of these apps that allows users to post or comment. 
+
+4. StudentUniverse: StudentUniverse is remarkably similar to Kayak, Skyscanner, Hopper, and Rome2Rio, yet StudentUniverse offers discounts on travel deals, however it does not allow for user comments or posts.  
+
+5. Meetup, SpottedbyLocals: These apps are designed to inform travelers of local events or cultural experiences in each city. They are used to help immerse a traveler into a new environment like any local. The main differences between StudyGuide and these apps are that our users are verified college students and the information on StudyGuide comes from these verified college students. These apps are incredibly useful; however they lack the ability to inform the user of the age demographic or atmosphere specifics of the activities.  
 
 # Feasibility
 We think the shallow trench version of our app is feasible – we all have some experience with React Native with Expo Go as a supporting tool from our Platform Based Computing class as well as projects we have completed in other courses. We have used JavaScript in React Native and have done simple formatting/front end work with CSS.  
