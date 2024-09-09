@@ -1,13 +1,14 @@
 # Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/28/24  | Brainstormed ideas individually, created a group, and discussed potential ideas as a group  | IC and OC | 40 |
+| 8/28/24  | Brainstormed ideas individually, created a group, and discussed potential ideas as a group  | IC and OC | 50 |
 | 8/30/24  | Created a group github page, project backlog, and discussed details about our abstract | IC and OC  | 30  |
 | 8/31  | Researched back end tech that all members were confident and comfortable using  | OC | 15  |
 | 9/3/2024  | Collaborated on an abstract and project description | OC | 15  |
 # Week 2 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/4/24  | revisited abstract and posted on kanban board | IC and OC  | 30 |
+| 9/4/24  | revisited abstract and posted on kanban board | IC and OC  | 60 |
 | 9/5/24  | Met with team, finalized our user stories, discussed scope, finalized shallow trench | OC | 90 |
-| 9/6/2024  | started figma, began and completed modelstorm, spoke with buddy team| IC | 40 |
+| 9/6/2024  | started figma, began and completed modelstorm, spoke with buddy team| IC | 50 |
+| 9/9/2024  | worked on figma, began and completed competed projects portion of wiki, updated kanban | IC | 50 |
