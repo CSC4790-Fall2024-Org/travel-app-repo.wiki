@@ -15,7 +15,7 @@
 | 9/5/24  | met with team to do user stories, sprint 2 tasks | OC | 90 |
 | 9/6/24  | documented scope on wiki, set up release 1 on wiki, did modelstorm, started figma, discussed tech stack and db | IC | 40 |
 | 9/6/24  | documented tech stack, updated scope documentation | OC | 7 |
-| 9/9/24 | wrote 360 perspectives, discussed tech stack and db | IC | 40 |
+| 9/9/24 | wrote 360 perspectives, discussed tech stack, figma wireframe, and db | IC | 40 |
 
 
 
