@@ -19,6 +19,18 @@ We think the shallow trench version of our app is feasible – we all have some 
 The more challenging aspect of our project will be creating and using the database. We plan to use Cloud Firestore database for this as we have researched that it is compatible with React Native and we have found good tutorials online on using Cloud Firestore to flexibly store and sync data. Isabel and Madison have some experience using Cloud Firestore in Platform Based Computing as well. We have also all taken the Databases course, so we have a strong understanding of relational databases. 
 
 # Risk
+1. Our app being too similar to existing apps  
+    - Mitigation plan: We are going to focus only on a young audience and reduce our scope to become a resource for Villanova Study Abroad. 
+
+2. Database being hard to handle 
+    - Mitigation plan: We will do significant research to become familiar with Cloud Firestore so that we all feel comfortable working with it. Also, for the moment, we are not going to include a comment function for the app to reduce the risk of encountering issues in the database. 
+
+3. Filters not working correctly/ challenges when grouping results 
+    - Mitigation plan: The posts will mostly rely on selecting an option (ex: type of restaurant: sit down, fast food or 1, 2, 3, 4, 5 stars) to reduce the difficulty that we could encounter when grouping similar results for the filters to function correctly. The only written section will be the actual recommendation.  
+    - We also have some concern that Cloud Firestore will struggle if our queries are too complex, so we need to keep our database organized well and avoid using an excess amount of filters 
+
+4. Saving user’s profiles in the app after their first use 
+    - Mitigation plan: To ensure that the user is able to have their profile logged in the app whenever they access it, we will do significant research to understand the process that we have to follow to make that happen.  
 
 # Tech Stack
 React Native (will use Expo Go), Javascript, CSS, Cloud Firestore database (Firebase)
