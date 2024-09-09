@@ -20,7 +20,9 @@ To start, we are not going to have the feature for commenting on recommendations
 
 4. StudentUniverse: StudentUniverse is remarkably similar to Kayak, Skyscanner, Hopper, and Rome2Rio, yet StudentUniverse offers discounts on travel deals, however it does not allow for user comments or posts.  
 
-5. Meetup, SpottedbyLocals: These apps are designed to inform travelers of local events or cultural experiences in each city. They are used to help immerse a traveler into a new environment like any local. The main differences between StudyGuide and these apps are that our users are verified college students and the information on StudyGuide comes from these verified college students. These apps are incredibly useful; however they lack the ability to inform the user of the age demographic or atmosphere specifics of the activities.  
+5. Meetup, SpottedbyLocals: These apps are designed to inform travelers of local events or cultural experiences in each city. They are used to help immerse a traveler into a new environment like any local. The main differences between StudyGuide and these apps are that our users are verified college students and the information on StudyGuide comes from these verified college students. These apps are incredibly useful; however they lack the ability to inform the user of the age demographic or atmosphere specifics of the activities.
+
+6. Tiktok, Instagram: These are social media apps that are completely run by user content and media. This is like StudyGuide, however on Tiktok and Instagram users are verified based on many factors. None of these factors are university student verification. Additionally, the content on these apps is not all to inform, many times content is created as entertainment.    
 
 # Feasibility
 We think the shallow trench version of our app is feasible – we all have some experience with React Native with Expo Go as a supporting tool from our Platform Based Computing class as well as projects we have completed in other courses. We have used JavaScript in React Native and have done simple formatting/front end work with CSS.  
