@@ -14,6 +14,9 @@ To start, we are not going to have the feature for commenting on recommendations
 # Competing Products
 
 # Feasibility
+We think the shallow trench version of our app is feasible – we all have some experience with React Native with Expo Go as a supporting tool from our Platform Based Computing class as well as projects we have completed in other courses. We have used JavaScript in React Native and have done simple formatting/front end work with CSS.  
+
+The more challenging aspect of our project will be creating and using the database. We plan to use Cloud Firestore database for this as we have researched that it is compatible with React Native and we have found good tutorials online on using Cloud Firestore to flexibly store and sync data. Isabel and Madison have some experience using Cloud Firestore in Platform Based Computing as well. We have also all taken the Databases course, so we have a strong understanding of relational databases. 
 
 # Risk
 
