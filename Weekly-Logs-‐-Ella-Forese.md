@@ -12,4 +12,4 @@
 | 9/4/24  | Updated abstract and decided ground rules | IC  | 40 mins  |
 | 9/5/24  | Met with group to work on user stories, shallow trench, and scope. Discussed story point estimates. | OC  | 90 mins  |
 | 9/6/24  | Model-storming, continued on release 1 notes including scope, started Figma. Confirmed tech stack.  | IC  | 40 mins  |
-| 9/9/24  | Completed sprint 3 planning, identified risks, discussed feasibility, looked into competing products and how to differentiate ours | IC  | 40 mins  |
+| 9/9/24  | Completed sprint 3 planning, wrote up and discussed feasibility, worked on figma | IC  | 40 mins  |
