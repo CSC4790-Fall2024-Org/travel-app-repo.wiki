@@ -34,8 +34,6 @@ As a student looking for recommendations about where to go out in the city I am 
 
 As a software engineer for StudyGuide, I want to use a tech stack that everyone on the team can learn within 2 weeks. 
 
-As a stakeholder for StudyGuide, I want the app to be accessible on phones so that students traveling on the weekend with their phone instead of their laptop while studying abroad can access the app. 
-
 ### Additional Feature (if there is time to add) 
 
 As someone who is viewing posts on the StudyGuide app, I want to be able to add comments so that I can share additional information and interact with other users.  
