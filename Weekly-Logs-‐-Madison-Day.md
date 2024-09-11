@@ -21,7 +21,7 @@
 * I don't know my figma password. I reset my password.
 
 # Week 3 Log
-| 9/11/24 | worked on figma, shallow trench user stories, started editing user stories, wrote new user stories, powerpoint for demo | IC | 45 |
+| 9/11/24 | figma, shallow trench, edited user stories, wrote new user stories, powerpoint for demo | IC | 45 |
 | 9/11/24 | continued editing user stories, updated user stories in backlog, redid user story wiki | OC | 40 |
 
 # Week 4 Log
