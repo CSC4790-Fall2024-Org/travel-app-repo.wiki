@@ -23,7 +23,7 @@
 # Week 3 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/11/24 | figma, shallow trench, edited user stories, wrote new user stories, powerpoint for demo | IC | 45 |
+| 9/11/24 | worked on figma, shallow trench user stories, edited user stories, wrote new user stories, powerpoint for demo | IC | 45 |
 | 9/11/24 | continued editing user stories, updated user stories in backlog, redid user story wiki | OC | 40 |
 
 # Week 4 Log
