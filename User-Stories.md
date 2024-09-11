@@ -2,7 +2,7 @@
 
 As a study abroad student visiting Rome, I want to find affordable places to eat so that I can enjoy good local Italian food on a student’s limited budget. 
 
-As someone who previously studied abroad, I want to be able to share recommendations of my favorite restaurants from the cities that I traveled to. 
+As a student who previously studied abroad, I want to be able to share recommendations of my favorite restaurants from the cities that I traveled to. 
 
 # Beyond the Shallow Trench: 
 
