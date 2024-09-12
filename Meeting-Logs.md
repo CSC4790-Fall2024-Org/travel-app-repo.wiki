@@ -3,3 +3,6 @@
 We created out user stories and prioritized the shallow trench. 
 We also spoke about story point estimates. 
 Every team member attended the meeting.
+
+# 9/12 Meeting 
+We completed the Figma and our demo 1 presentation. We also began to work on developing the environmental setup for two team members. 
