@@ -16,3 +16,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/11/24  | worked on figma, started our Demo 1 presentation, added TA to GitHub, and revisited our shallow trench stories | IC | 50 |
+| 9/12/24  | completed figma, completed Demo 1 presentation, and began to develop our environmental setup | 0C | 70 |
