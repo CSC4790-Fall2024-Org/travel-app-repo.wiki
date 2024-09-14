@@ -18,8 +18,10 @@
 # Week 3 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/10/24  |  | OC  |   |
-
+| 9/10/24  | Worked on Figma wireframe | OC  | 60 mins |
+| 9/11/24  | Collaborated on Figma, started powerpoint, talked about main functions | IC  | 90 mins |
+| 9/12/24  | Collaborated on finishing the ppt presentation | OC  | 75 mins |
+| 9/15/24  |  | OC  |  |
 
 
 
