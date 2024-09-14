@@ -18,3 +18,5 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/11/24  | Completed figma, made demo 1 slides | IC  | 40 mins  |
+| 9/12/24  | Began configuring react native app and made firestore account | OC  | 70 mins  |
+| 9/14/24  | Tested connection with Firestore from react app, made sample username inputs to DB | OC  | 60 mins  |
