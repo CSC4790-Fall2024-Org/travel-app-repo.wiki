@@ -26,6 +26,7 @@
 | 9/11/24 | worked on figma, shallow trench user stories, edited user stories, wrote new user stories, powerpoint for demo | IC | 45 |
 | 9/11/24 | continued editing user stories, updated user stories in backlog, redid user story wiki | OC | 40 |
 | 9/12/24 | worked on setting up environment, creating rn app | OC | 85 |
+| 9/15/24 | setting up dev environment, pushing/pulling changes from github | OC | 75 |
 
 # Week 4 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
