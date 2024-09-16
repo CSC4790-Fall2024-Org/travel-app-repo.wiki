@@ -19,4 +19,4 @@
 | 9/12/24  | completed figma, completed Demo 1 presentation, and began to develop our environmental setup | OC | 70 |
 | 9/13/24  | began to develop my environmental setup | OC | 40 |
 | 9/15/24  | completed the groups and my own environmental setup and practiced our presentation | OC | 90 |
-| 9/16/24  | presented our demo 1 to the class | OC | 20 |
+| 9/16/24  | presented our demo 1 to the class and listened to the other groups presentation| OC | 50 |
