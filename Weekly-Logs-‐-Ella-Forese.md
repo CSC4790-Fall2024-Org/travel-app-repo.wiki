@@ -20,5 +20,5 @@
 | 9/11/24  | Completed figma, made demo 1 slides | IC  | 40 mins  |
 | 9/12/24  | Began configuring react native app and made firestore account | OC  | 70 mins  |
 | 9/14/24  | Tested connection with Firestore from react app, made sample username inputs to DB | OC  | 60 mins  |
-| 9/15/24  | Got everyone's github setup configured and practiced our presentation | OC  | 60 mins  |
+| 9/15/24  | Got everyone's github setup configured and practiced our presentation | OC  | 90 mins  |
 | 9/14/24  | Presented release 1 | IC  | 10 mins  |
