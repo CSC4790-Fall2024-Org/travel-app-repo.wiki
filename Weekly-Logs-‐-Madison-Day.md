@@ -31,7 +31,7 @@
 | 9/16/24 | presentation for release 1, retrospective | IC | 50 |
 
 ## Obstacles and how I will resolve them
-* My react native app had issue due to wifi. Ella's worked, so pull code from her branch and put into mine so that we use her app.
+* My react native app had issue due to wifi. Ella's worked so get code from her branch and put into mine so that we use her app.
 
 # Week 4 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
