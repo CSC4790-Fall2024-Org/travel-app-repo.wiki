@@ -27,6 +27,7 @@
 | 9/11/24 | continued editing user stories, updated user stories in backlog, redid user story wiki | OC | 40 |
 | 9/12/24 | worked on setting up environment, creating rn app | OC | 85 |
 | 9/15/24 | setting up dev environment, pushing/pulling changes from github | OC | 75 |
+| 9/15/24 | practice for presentation | OC | 10 |
 
 # Week 4 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
