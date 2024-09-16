@@ -6,3 +6,6 @@ Every team member attended the meeting.
 
 # 9/12 Meeting 
 We completed the Figma and our demo 1 presentation. We also began to work on developing the environmental setup for two team members. 
+
+# 9/15 Meeting 
+We completed our main and individual GitHub and branches. We worked on our presentation and how to present it. 
