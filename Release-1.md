@@ -57,3 +57,8 @@ React Native (will use Expo Go), Javascript, CSS, Cloud Firestore database (Fire
 The client end (user interface) will include JavaScript, CSS, and React Native. The client end will be connected to the server side which is connected to the database containing the user profile and user posts. The relational will be connected to the database and contain cloud Firestore. 
 Tech stack: React Native, Expo Go, Javascript, CSS, Cloud Firestore 
 [Senior Project.pdf](https://github.com/user-attachments/files/16910040/Senior.Project.pdf)
+
+# Feedback from Presentation
+- Include comments and interaction between users as a future function 
+- Include relevant filters for food (ex: dietary restrictions)
+- Include information of local grocery shops 
