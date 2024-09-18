@@ -36,3 +36,8 @@
 # Week 4 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 9/18/24 | download VS code on loaner, retrospective | IC | 40 |
+
+## Obstacles and how I will resolve them
+* My laptop broke. I got a loaner because Unit can't fix it, so it will take some time to fix.
+* The loaner laptop does not have VS code. I downloaded VS Code onto the loaner so that I can work on project while I have loaner.
