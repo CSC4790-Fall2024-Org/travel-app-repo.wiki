@@ -22,3 +22,8 @@
 | 9/14/24  | Tested connection with Firestore from react app, made sample username inputs to DB | OC  | 60 mins  |
 | 9/15/24  | Got everyone's github setup configured and practiced our presentation | OC  | 90 mins  |
 | 9/14/24  | Presented release 1 | IC  | 10 mins  |
+
+# Week 4 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/18/24  | Sprint retrospective, prepared for sprint 4 | IC  | 40 mins  |
