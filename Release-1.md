@@ -64,5 +64,5 @@ Tech stack: React Native, Expo Go, Javascript, CSS, Cloud Firestore
 - Include information of local grocery shops 
 
 # Retrospective 
-What went well: Time management, communicating properly, consistent with our progress, how we prioritized longer or more important tasks 
-What can be improved: dividing work evenly and based on strengths, becoming more comfortable with GitHub individually and using it as a group
+- What went well: Time management, communicating properly, consistent with our progress, how we prioritized longer or more important tasks 
+- What can be improved: dividing work evenly and based on strengths, becoming more comfortable with GitHub individually and using it as a group
