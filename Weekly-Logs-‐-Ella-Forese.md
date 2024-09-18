@@ -1,4 +1,4 @@
-# Week 1 Log:
+# Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/28  | Brainstormed ideas alone and with group  | IC/OC  | 40 min|
