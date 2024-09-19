@@ -37,6 +37,7 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/18/24 | download VS code on loaner, retrospective and planning | IC | 40 |
+| 9/19/2024 | downloaded git on loaner, created new branch for me with code, helped with setting up login and sign up pages | OC | 60 | 
 
 ## Obstacles and how I will resolve them
 * My laptop broke. I got a loaner because Unit can't fix it, so it will take some time to fix.
