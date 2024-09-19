@@ -9,3 +9,6 @@ We completed the Figma and our demo 1 presentation. We also began to work on dev
 
 # 9/15 Meeting 
 We completed our main and individual GitHub and branches. We worked on our presentation and how to present it. 
+
+# 9/19 Meeting 
+We fixed issues with expo downloads in our branches, cleaned development branch, and started making skeleton of app pages.
