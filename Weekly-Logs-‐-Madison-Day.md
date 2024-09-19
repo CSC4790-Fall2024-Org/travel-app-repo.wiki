@@ -41,3 +41,4 @@
 ## Obstacles and how I will resolve them
 * My laptop broke. I got a loaner because Unit can't fix it, so it will take some time to fix.
 * The loaner laptop does not have VS code. I downloaded VS Code onto the loaner so that I can work on project while I have loaner.
+* The loaner laptop did not have Git so I downloaded Git. At first it didn't work, but I went to Unit and they helped me. I have git now.
