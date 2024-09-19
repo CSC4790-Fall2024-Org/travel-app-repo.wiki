@@ -27,3 +27,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/18/24  | Sprint retrospective, prepared for sprint 4 | IC  | 40 mins  |
+| 9/18/24  | Started creating skeleton of react app| OC  | 60 mins  |
