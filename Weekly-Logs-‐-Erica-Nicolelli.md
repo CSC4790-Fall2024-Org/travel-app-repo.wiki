@@ -20,3 +20,8 @@
 | 9/13/24  | began to develop my environmental setup | OC | 40 |
 | 9/15/24  | completed the groups and my own environmental setup and practiced our presentation | OC | 90 |
 | 9/16/24  | presented our demo 1 to the class and listened to the other groups presentation| IC | 50 |
+# Week 4 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/18/24  | completed our retrospective and planned for sprint 4  | IC | 50 |
+| 9/19/24  | fixed our GitHub main branch and created a user login and signup page | 0C | 80 |
