@@ -28,3 +28,4 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/18/24  | Sprint retrospective, prepared for sprint 4 | IC  | 40 mins  |
 | 9/18/24  | Started creating skeleton of react app| OC  | 80 mins  |
+| 9/20/24  | Started building firestore DB further, delegated work for the weekend, looked into abroad locations to feature| OC  | 60 mins  |
