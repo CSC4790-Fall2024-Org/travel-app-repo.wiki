@@ -24,6 +24,15 @@
 | 9/15/24  | Collaborating on setting up the environment and testing expo go | OC  | 90 mins |
 | 9/16/24  | Release 1 presentation | IC  | 10 mins |
 
+# Week 4 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/18/24  | Collaborated on setting up the app and having the most up to date code in all branches | IC  | 50 mins |
+| 9/19/24  | Started coding the skeleton of pages  | OC  | 60 mins |
+| 9/20/24  | Researched firebase and setting up sign up/login page | OC  | 60 mins |
+| 9/22/24  |  | OC  |  |
+| 9//24  |  |   |  |
+
 
 
 
