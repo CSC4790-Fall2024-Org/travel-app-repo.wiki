@@ -12,3 +12,6 @@ We completed our main and individual GitHub and branches. We worked on our prese
 
 # 9/19 Meeting 
 We fixed issues with expo downloads in our branches, cleaned development branch, and started making skeleton of app pages.
+
+# 9/20 Meeting
+We met and delegated tasks for the weekend, worked on firebase database collections, and started sign up/log in pages.
