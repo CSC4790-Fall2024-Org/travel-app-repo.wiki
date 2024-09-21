@@ -39,6 +39,7 @@
 | 9/18/24 | download VS code on loaner, retrospective and planning for release 2 | IC | 40 |
 | 9/19/2024 | downloaded git on loaner, created new branch for me with code, helped with setting up login and sign up pages | OC | 80 | 
 | 9/20/2024 | researched villanova study abroad programs, started writing up filter info, delegated tasks for coding, helped working on firebase db | OC | 65 |
+| 9/21/24 | set up locations collections on db and filled it with locations I researched yesterday, researched subcollections in collections on firebase, set up 1 subcollection in a location doc to show group in mtg tmw | OC 60 |
 
 ## Obstacles and how I will resolve them
 * My laptop broke. I got a loaner because Unit can't fix it, so it will take some time to fix.
