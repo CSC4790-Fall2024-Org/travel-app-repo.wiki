@@ -26,3 +26,4 @@
 | 9/18/24  | completed our retrospective and planned for sprint 4  | IC | 50 |
 | 9/19/24  | fixed our GitHub main branch and created a user login and signup page | 0C | 80 |
 | 9/20/24  | established and divided up work load and researched firebase real-time database and email verification | 0C | 50 |
+| 9/21/24  | created the SignUp and Login pages and created a firebase.js file that should connect the files to the database but is not work yet | 0C | 120 |
