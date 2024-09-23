@@ -46,3 +46,24 @@
 * The loaner laptop does not have VS code. I downloaded VS Code onto the loaner so that I can work on project while I have loaner.
 * The loaner laptop did not have Git so I downloaded Git. At first it didn't work, but I went to Unit and they helped me. I have git now.
 * I will be working on database stuff and research for app for the next couple days while I figure out a long term solution to my laptop issue. I will be more focused on coding pages that need to be coded after the sign up/log in pages are finished.
+
+# Week 5 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24 | drew diagrams of database structure and discussed how to structure database, worked on sign in/login code, researched how to filter data from firestore db | IC | 50 |
+
+
+## Obstacles and how I will resolve them
+
+
+# Week 6 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
+## Obstacles and how I will resolve them
+
+# Week 7 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
+## Obstacles and how I will resolve them
