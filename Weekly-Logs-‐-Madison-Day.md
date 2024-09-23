@@ -54,7 +54,7 @@
 | 9/23/24 | updated release 2 wiki with notes, updated diagrams from class and added to shared folder | OC | 35 |
 
 ## Obstacles and how I will resolve them
-
+I had to get a new laptop, so I do not have any of the software downloaded. I will download it (git, vs code, etc., expo, etc.).
 
 # Week 6 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
