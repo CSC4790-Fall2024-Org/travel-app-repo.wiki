@@ -27,3 +27,7 @@
 | 9/19/24  | fixed our GitHub main branch and created a user login and signup page | 0C | 80 |
 | 9/20/24  | established and divided up work load and researched firebase real-time database and email verification | 0C | 50 |
 | 9/21/24  | created the SignUp and Login pages and created a firebase.js file that should connect the files to the database but is not work yet | 0C | 120 |
+# Week 5 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24  | discussed release 1 grade and how to improve, discussed the firebase collection logistical set up | IC | 50 |
