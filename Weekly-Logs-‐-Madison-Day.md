@@ -52,6 +52,8 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/23/24 | drew diagrams of database structure and discussed how to structure database, worked on sign in/login code, researched how to filter data from firestore db | IC | 50 |
 | 9/23/24 | updated release 2 wiki with notes, updated diagrams from class and added to shared folder | OC | 35 |
+| 9/25/24 | redesigned db structure with Isa, resarched db structuring in firebase | IC | 50 |
+| 9/25/24 | worked on db structure, modeled new db structure with Isa, updated kanban board with new tasks to accommodate new db plan | OC | 30 | 
 
 ## Obstacles and how I will resolve them
 I had to get a new laptop, so I do not have any of the software downloaded. I will download it (git, vs code, etc., expo, etc.).
