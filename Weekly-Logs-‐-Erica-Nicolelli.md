@@ -31,3 +31,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/23/24  | discussed release 1 grade and how to improve, discussed the firebase collection logistical set up | IC | 50 |
+| 9/24/24  | changed the sign up email requirements so that it requires a university associated email and connected the sign in page to the firebase db collections portion | OC | 100 |
