@@ -54,6 +54,7 @@
 | 9/23/24 | updated release 2 wiki with notes, updated diagrams from class and added to shared folder | OC | 35 |
 | 9/25/24 | redesigned db structure with Isa, resarched db structuring in firebase | IC | 50 |
 | 9/25/24 | worked on db structure, modeled new db structure with Isa, updated kanban board with new tasks to accommodate new db plan | OC | 30 | 
+| 9/26/24 | created 3 collections in db, updated 2 collections, deleted old collections and outdated entries in db, fixed user id vs. authentication id issue, made first entries into posts and users, added ID's to documents in collections,  made changes to pages of code to reflect db changes, modeled new navigation of pages | OC | 100 |
 
 ## Obstacles and how I will resolve them
 I had to get a new laptop, so I do not have any of the software downloaded. I will download it (git, vs code, etc., expo, etc.).
