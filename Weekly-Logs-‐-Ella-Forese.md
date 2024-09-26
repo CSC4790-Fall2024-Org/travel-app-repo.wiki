@@ -30,3 +30,9 @@
 | 9/18/24  | Started creating skeleton of react app| OC  | 80 mins  |
 | 9/20/24  | Started building firestore DB further, delegated work for the weekend, looked into abroad locations to feature| OC  | 60 mins  |
 | 9/21/24  | Altered content page to display list of all cities Madison added to the firestore| OC  | 20 mins  |
+
+# Week 5 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24  | Prepared for sprint 4 | IC  | 40 mins  |
+| 9/26/24  | Worked on database, made user id and build navigation from login and signup to profile | OC  | 60 mins  |
