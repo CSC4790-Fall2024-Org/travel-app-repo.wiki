@@ -15,3 +15,6 @@ We fixed issues with expo downloads in our branches, cleaned development branch,
 
 # 9/20 Meeting
 We met and delegated tasks for the weekend, worked on firebase database collections, and started sign up/log in pages.
+
+# 9/26
+We met and worked on the database and navigation.
