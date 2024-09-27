@@ -30,8 +30,16 @@
 | 9/18/24  | Collaborated on setting up the app and having the most up to date code in all branches | IC  | 50 mins |
 | 9/19/24  | Started coding the skeleton of pages  | OC  | 60 mins |
 | 9/20/24  | Researched firebase and setting up sign up/login page | OC  | 60 mins |
-| 9/22/24  |  | OC  |  |
-| 9//24  |  |   |  |
+| 9/23/24  | Researched and learned about collections in firestore | IC | 50 mins |
+
+
+# Week 5 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/25/24  | Made a model for the database | IC  | 50 mins |
+| 9/26/24  | Finished setting up the collections and subcollections in firstore | OC  | 60 mins |
+| 9//24  |  | OC  |  |
+| 9//24  |  | OC  |  |
 
 
 
