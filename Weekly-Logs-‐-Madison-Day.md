@@ -55,6 +55,8 @@
 | 9/25/24 | redesigned db structure with Isa, resarched db structuring in firebase | IC | 50 |
 | 9/25/24 | worked on db structure, modeled new db structure with Isa, updated kanban board with new tasks to accommodate new db plan | OC | 30 | 
 | 9/26/24 | created 3 collections in db, updated 2 collections, deleted old collections and outdated entries in db, fixed user id vs. authentication id issue, made first entries into posts and users, added ID's to documents in collections,  made changes to pages of code to reflect db changes, modeled new navigation of pages | OC | 100 |
+|9/27/24 | explained what changes Isabel and I made to the code and how we modeled the app with navigation through pages, explained collections in db we set up, discussed and worked on home page in class, rewrote a cleaner version of app model to post on wiki, made a FindFoodPosts page to choose location on, added button to App.js for FindFoodPosts | IC | 50 |
+| 9/27/24 | finished rewriting a cleaner version of app model to post on wiki, put the most up to date versions of models of db structure and app page navigation that Isabel and I have been working on onto wiki for release 2, made commit and pushed to git for the FindFoodPosts page and the changes I made to App.js | OC | 40 |
 
 ## Obstacles and how I will resolve them
 I had to get a new laptop, so I do not have any of the software downloaded. I will download it (git, vs code, etc., expo, etc.).
