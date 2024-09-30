@@ -64,8 +64,7 @@ I had to get a new laptop, so I do not have any of the software downloaded. I wi
 # Week 6 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/30/24 | merged changes Isabel, Ella, and Madison made to code for creating and viewing posts, worked on debugging code after merging | IC 
- 50 |
+| 9/30/24 | merged changes Isabel, Ella, and Madison made to code for creating and viewing posts, worked on debugging code after merging | IC | 50 |
 |9/30/24 | debugged code for finding food posts page with Isabel | OC | 30 | 
 
 ## Obstacles and how I will resolve them
