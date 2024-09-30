@@ -15,7 +15,14 @@ release 2 notes
 
 
 ## 9/25/24 Madison and Isabel modeled collections for database structure and navigation through app (which has since been updated)
-
 [9-25-24 Updated Db Structure and Collections model (3).pdf](https://github.com/user-attachments/files/17166757/9-25-24.Updated.Db.Structure.and.Collections.model.3.pdf)
+
+# AI Usage
+We have used chat gpt for generating the skeleton of the javascript code. This is helped us save time on repetitive code sections like page navigation and buttons, so we have been able to work more on features like login/signup and the database. We have found some issues with chat gpt generating incorrect import statements/referencing incorrect versions of react native and firebase, so we have had to double check these and make sure we are just pulling some lines from chat gpt and not replacing entire files. 
+
+
+
+# Velocity
+num story points/iteration
 
 
