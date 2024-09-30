@@ -38,8 +38,8 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/25/24  | Made a model for the database | IC  | 50 mins |
 | 9/26/24  | Finished setting up the collections and subcollections in firstore | OC  | 60 mins |
-| 9//24  |  | OC  |  |
-| 9//24  |  | OC  |  |
+| 9/28/24  | Worked on home page buttons | OC  | 50 mins |
+| 9/30/24  | Worked in AI and velocity and merging code | IC | 50 mins |
 
 
 
