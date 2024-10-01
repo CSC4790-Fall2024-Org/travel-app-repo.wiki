@@ -36,3 +36,4 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/23/24  | Prepared for sprint 4 | IC  | 40 mins  |
 | 9/26/24  | Worked on database, made user id and build navigation from login and signup to profile | OC  | 60 mins  |
+| 9/30/24  | Outlined work for next sprint, began improving the email verification | IC  | 50 mins  |
