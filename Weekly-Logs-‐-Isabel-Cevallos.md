@@ -39,7 +39,16 @@
 | 9/25/24  | Made a model for the database | IC  | 50 mins |
 | 9/26/24  | Finished setting up the collections and subcollections in firstore | OC  | 60 mins |
 | 9/28/24  | Worked on home page buttons | OC  | 50 mins |
-| 9/30/24  | Worked in AI and velocity and merging code | IC | 50 mins |
+| 9/30/24  | Worked in AI and velocity and merging code | IC | 60 mins |
+
+
+# Week 6 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/02/24  |  | IC  | 50 mins |
+| 10//24  |  | OC  | 60 mins |
+| 10//24  |  | OC  | 50 mins |
+| 10//24  |  | IC | 60 mins |
 
 
 
