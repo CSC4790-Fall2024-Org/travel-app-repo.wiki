@@ -34,4 +34,9 @@
 | 9/24/24  | changed the sign up email requirements so that it requires a university associated email and connected the sign in page to the firebase db collections portion | OC | 100 |
 | 9/25/24  | discussed a new program path for profile posts for each user, discussed the overall implementation for the db  | IC | 50 |
 | 9/27/24  | discussed error messages a user can/should receive, discussed how to validate an university email (currently the validation is that the email must contain ".edu") | IC | 50 |
-| 9/30/24  |  | IC | 50 |
+# Week 6 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/30/24  | Discussed errors within the code and worked through merge issues on GitHub | IC | 50 |
+| 10/1/24  | Created personalized errors for the login page | OC | 45 |
+| 10/2/24  | Discussed problems with password reset and email verification for university students and changed our db diagram and user paths | IC | 50 |
