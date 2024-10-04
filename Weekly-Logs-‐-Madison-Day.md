@@ -67,6 +67,8 @@ I had to get a new laptop, so I do not have any of the software downloaded. I wi
 | 9/30/24 | merged changes Isabel, Ella, and Madison made to code for creating and viewing posts, worked on debugging code after merging | IC | 50 |
 |9/30/24 | debugged code for finding food posts page with Isabel | OC | 30 | 
 | 10/2/24 | collaborated on debugging issue with homepage, discussed plan for the rest of sprint 6, downloaded git, github desktop, vs code, and microsoft apps to my new laptop | IC | 50 |
+| 10/3/24 | researched what I need to download on my new laptop (node, rn, etc) and how to do that on a windows laptop and started downloading stuff | OC 45 |
+|10/4/24 | downloaded necessary apps/software (node, react native, etc) before class | OC | 60 |
 
 ## Obstacles and how I will resolve them
 My new laptop does not have any software. I reached out to Ms. Obermyer who provided me with information on downloading react native. I downloaded software necessary for our project through the Villanova website, the information from Ms. Obermyer, and through research.
