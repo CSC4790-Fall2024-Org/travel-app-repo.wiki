@@ -24,5 +24,6 @@ We have used chat gpt for generating the skeleton of the javascript code. This i
 
 # Velocity
 num story points/iteration
-We have generally completed about three minor (small t-shirt) and two major (large t-shirt) tickets per sprint. 
+
+We have generally completed about three minor (small t-shirt) and two major (large t-shirt) tickets per sprint. For our next sprint, we will do more story point estimates on our tickets so we can calculate a more accurate velocity.
 
