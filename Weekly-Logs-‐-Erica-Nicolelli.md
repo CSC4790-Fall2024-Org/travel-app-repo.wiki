@@ -40,3 +40,6 @@
 | 9/30/24  | Discussed errors within the code and worked through merge issues on GitHub | IC | 50 |
 | 10/1/24  | Created personalized errors for the login page | OC | 45 |
 | 10/2/24  | Discussed problems with password reset and email verification for university students and changed our db diagram and user paths | IC | 50 |
+| 10/4/24  | Discussed our last tasks that need to be done before demo 2 and started the powerpoint | IC | 50 |
+| 10/6/24  | Further personalized errors and made the reset password that sent an email to the user allowing them to change their password | OC | 70 |
+| 10/6/24  | Finished the demo 2 presentation and tried to trouble shoot the email verification | OC | 180 |
