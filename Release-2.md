@@ -31,3 +31,11 @@ num story points/iteration
 
 We have generally completed about three minor (small t-shirt) and two major (large t-shirt) tickets per sprint. For our next sprint, we will do more story point estimates on our tickets so we can calculate a more accurate velocity.
 
+# Screen recording of working app
+
+
+https://github.com/user-attachments/assets/ac740b8c-1504-4004-abc8-86f6e6d07d70
+
+https://github.com/user-attachments/assets/0b842764-1e82-4c36-a5b3-cfc510f20678
+
+
