@@ -15,10 +15,7 @@ release 2 notes
 
 
 ## 9/25/24 Madison and Isabel modeled collections for database structure and navigation through app (which has since been updated)
-[9-25-24 Updated Db Structure and Collections model (3).pdf](https://github.com/user-attachments/files/1
-
-![IMG_032C1733E5E0-1](https://github.com/user-attachments/assets/86e41db3-a98e-4af0-82e2-42b07ca64c4f)
-7166757/9-25-24.Updated.Db.Structure.and.Collections.model.3.pdf)
+[9-25-24 Updated Db Structure and Collections model (3).pdf](https://github.com/user-attachments/files/17166757/9-25-24.Updated.Db.Structure.and.Collections.model.3.pdf)
 
 
 # AI Usage
