@@ -45,10 +45,10 @@
 # Week 6 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/02/24  |  | IC  | 50 mins |
-| 10//24  |  | OC  | 60 mins |
-| 10//24  |  | OC  | 50 mins |
-| 10//24  |  | IC | 60 mins |
+| 10/02/24  | Added buttons and created specific post pages | IC  | 50 mins |
+| 10/04/24  | Started presentation, modified abstract | IC  | 50 mins |
+| 10/06/24  | Finished ppt, worked on Create Food Post page, created diagram, solved issues | OC  | 150 mins |
+| 10/07/24  | Presented release 2 ppt | IC | 50 mins |
 
 
 
