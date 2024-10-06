@@ -44,4 +44,6 @@
 | 10/1/24  | Altered the sign up to send an email and not allow login until verified  | OC  | 50 mins  |
 | 10/2/24  | Changed the page navigation, made user remain "logged in" | IC  |  50 mins  |
 | 10/4/24  | Made minor code changes, created readme| IC  | 50 mins  |
+| 10/6/24  | Troubleshooting issues with email verification, made and practiced presentation | OC  | 120 mins  |
+
 
