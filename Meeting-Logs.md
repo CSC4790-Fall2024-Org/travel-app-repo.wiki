@@ -18,3 +18,6 @@ We met and delegated tasks for the weekend, worked on firebase database collecti
 
 # 9/26 Meeting
 We met and worked on the database and navigation.
+
+# 10/6 Meeting
+Met and troubleshot issues with the email verification, made and practiced presentation
