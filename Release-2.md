@@ -39,3 +39,8 @@ https://github.com/user-attachments/assets/ac740b8c-1504-4004-abc8-86f6e6d07d70
 https://github.com/user-attachments/assets/0b842764-1e82-4c36-a5b3-cfc510f20678
 
 
+# Notes on release 2 demo comments/questions
+Using a dropdown for the city and year input as well. 
+Possible use of boolean for if the user has been verified yet.
+
+
