@@ -44,4 +44,7 @@ https://github.com/user-attachments/assets/0b842764-1e82-4c36-a5b3-cfc510f20678
   - minimize user typing to prevent issues
 - Possible use of boolean for if the user has been verified yet.
 
+# Retrospective
+We think we did really well and made a lot of progress. We can continue to improve our github skills. We are doing well keeping development and main branches good, but we still run into some issues with local branches. We have been keeping good coding practices when using github.
+
 
