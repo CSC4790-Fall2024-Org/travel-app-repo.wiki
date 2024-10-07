@@ -40,7 +40,8 @@ https://github.com/user-attachments/assets/0b842764-1e82-4c36-a5b3-cfc510f20678
 
 
 # Notes on release 2 demo comments/questions
-Using a dropdown for the city and year input as well. 
-Possible use of boolean for if the user has been verified yet.
+- Using a dropdown for the city and year input as well. 
+  - minimize user typing to prevent issues
+- Possible use of boolean for if the user has been verified yet.
 
 
