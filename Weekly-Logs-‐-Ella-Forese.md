@@ -49,6 +49,7 @@
 # Week 7 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 10/7/24  | Presented release 2| IC  | 50 mins  |
 | 10/8/24  | No class, attended GHC | OC  | N/A  |
 
 
