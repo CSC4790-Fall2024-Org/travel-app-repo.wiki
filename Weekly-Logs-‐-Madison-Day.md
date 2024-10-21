@@ -81,3 +81,21 @@ My new laptop does not have any software. I reached out to Ms. Obermyer who prov
 | ------------- | ------------- |------------- | ------------- |
 
 ## Obstacles and how I will resolve them
+
+# Week 8 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
+## Obstacles and how I will resolve them
+
+# Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
+## Obstacles and how I will resolve them
+
+# Week 10 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
+## Obstacles and how I will resolve them
