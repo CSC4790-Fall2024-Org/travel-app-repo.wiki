@@ -43,3 +43,12 @@
 | 10/4/24  | Discussed our last tasks that need to be done before demo 2 and started the powerpoint | IC | 50 |
 | 10/6/24  | Further personalized errors and made the reset password that sent an email to the user allowing them to change their password | OC | 70 |
 | 10/6/24  | Finished the demo 2 presentation and tried to trouble shoot the email verification | OC | 180 |
+| 10/7/24  | Presented our demo 2 presentation | IC | 50 |
+# Week 7 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+Attended Grace Hopper
+# Week 8 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Discussed our demo 3 presentation and what we should be working on individually and how to move forward given feedback | IC | 50 |
