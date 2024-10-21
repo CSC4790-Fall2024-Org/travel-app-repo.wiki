@@ -71,7 +71,7 @@ I had to get a new laptop, so I do not have any of the software downloaded. I wi
 |10/4/24 | downloaded necessary apps/software (node, react native, etc) before class | OC | 60 |
 | 10/4/24 | re-cloned repo with new laptop, created FindActivitiesPosts.js page and FindStayPosts.js pages which display location filter to choose form for viewing posts, did navigation from dropdown menu for view posts on Homepage to these pages | IC & OC | 60 |
 | 10/6/2024 | merged changes, release 2 ppt and summary for release 2, helped work on verification known defect, updated abstract, researched how to work on next part of finding food posts, documented known defect | OC | 140 |
-| 10/7/24 | presentation for release 2, release 2 retrospective | IC | 50 |
+
 
 ## Obstacles and how I will resolve them
 My new laptop does not have any software. I reached out to Ms. Obermyer who provided me with information on downloading react native. I downloaded software necessary for our project through the Villanova website, the information from Ms. Obermyer, and through research.
@@ -79,8 +79,10 @@ My new laptop does not have any software. I reached out to Ms. Obermyer who prov
 # Week 7 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 10/7/24 | presentation for release 2, release 2 retrospective | IC | 50 |
 
 ## Obstacles and how I will resolve them
+I was sick.
 
 # Week 8 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
