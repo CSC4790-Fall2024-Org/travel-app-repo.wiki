@@ -87,6 +87,7 @@ I was sick.
 # Week 8 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 10/21/24 | planning for sprint 8 and release 3, merged my change with main | IC | 50 |
 
 ## Obstacles and how I will resolve them
 
