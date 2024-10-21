@@ -51,6 +51,11 @@
 | 10/07/24  | Presented release 2 ppt | IC | 50 mins |
 
 
+# Week 7 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/08/24  | Attended Grace Hopper |  
+| 10/21/24  | Release 3 planning + discussing feedback | IC | 50 mins |
 
 
 
