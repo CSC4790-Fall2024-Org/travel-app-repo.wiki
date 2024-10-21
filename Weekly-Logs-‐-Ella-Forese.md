@@ -46,4 +46,14 @@
 | 10/4/24  | Made minor code changes, created readme| IC  | 50 mins  |
 | 10/6/24  | Troubleshooting issues with email verification, made and practiced presentation | OC  | 120 mins  |
 
+# Week 7 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/8/24  | No class, attended GHC | OC  | N/A  |
+
+
+# Week 8 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Spring 8 planning | IC  | 50 mins
 
