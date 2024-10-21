@@ -58,4 +58,11 @@
 | 10/21/24  | Release 3 planning + discussing feedback | IC | 50 mins |
 
 
+# Week 8 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10//24  |  |  |  mins |
+| 10//24  |  |  |  mins |
+
+
 
