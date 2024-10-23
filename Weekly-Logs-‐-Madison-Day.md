@@ -88,6 +88,8 @@ I was sick.
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24 | planning for sprint 8 and release 3, merged my change with main | IC | 50 |
+| 10/23/24 | worked on coding FindFoodPosts to get data from db and display it, based on location filter chosen | IC | 50 |
+| 10/23/24 | worked on coding and debugging FindFoodPosts page, changed FindFoodPosts to navigate to Posts page and display food posts filtered by location there | OC | 260 |
 
 ## Obstacles and how I will resolve them
 
