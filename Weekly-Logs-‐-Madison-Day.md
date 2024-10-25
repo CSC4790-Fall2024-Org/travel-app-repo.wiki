@@ -90,6 +90,8 @@ I was sick.
 | 10/21/24 | planning for sprint 8 and release 3, merged my change with main | IC | 50 |
 | 10/23/24 | worked on coding FindFoodPosts to get data from db and display it, based on location filter chosen | IC | 50 |
 | 10/23/24 | worked on coding and debugging FindFoodPosts page, changed FindFoodPosts to navigate to Posts page and display food posts filtered by location there | OC | 260 |
+|10/25/24 | worked on FindFoodPosts and Posts pages, standup and recap | IC | 50 |
+| 10/25/24 | debugged FindFoodPosts and Posts so that the food posts are displayed after a location is chosen when filtering food posts, fixed a known defect in code | OC |330 |
 
 ## Obstacles and how I will resolve them
 
