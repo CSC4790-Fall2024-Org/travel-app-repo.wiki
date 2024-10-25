@@ -56,5 +56,8 @@
 # Week 8 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/21/24  | Spring 8 planning | IC  | 50 mins
+| 10/21/24  | Sprint 8 planning | IC  | 50 mins
+| 10/23/24  | Worked together on bugs in app/starting on the sprint 8 tasks | IC  | 50 mins
+| 10/24/24  | Worked through login/signup bugs | OC  | 90 mins
+| 10/25/24  | Got login/signup working properly but still need to cleanup code | IC  | 50 mins
 
