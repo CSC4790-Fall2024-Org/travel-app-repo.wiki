@@ -21,3 +21,6 @@ We met and worked on the database and navigation.
 
 # 10/6 Meeting
 Met and troubleshot issues with the email verification, made and practiced presentation
+
+# 10/27 Meeting
+Reviewed all our of updates and merged all code into main, resolving merge conflicts. Discussed some changes to the database for the posts fields. 
