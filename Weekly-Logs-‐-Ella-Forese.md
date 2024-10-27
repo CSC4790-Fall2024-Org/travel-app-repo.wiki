@@ -60,4 +60,6 @@
 | 10/23/24  | Worked together on bugs in app/starting on the sprint 8 tasks | IC  | 50 mins
 | 10/24/24  | Worked through login/signup bugs | OC  | 90 mins
 | 10/25/24  | Got login/signup working properly but still need to cleanup code | IC  | 50 mins
+| 10/27/24  | Fixed bugs in login and signup, added error messages | OC  | 60 mins
+
 
