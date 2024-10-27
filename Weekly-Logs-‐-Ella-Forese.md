@@ -61,5 +61,6 @@
 | 10/24/24  | Worked through login/signup bugs | OC  | 90 mins
 | 10/25/24  | Got login/signup working properly but still need to cleanup code | IC  | 50 mins
 | 10/27/24  | Fixed bugs in login and signup, added error messages | OC  | 60 mins
+| 10/27/24  | Met and reviewed all updates and merged code | OC  | 60 mins
 
 
