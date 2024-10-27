@@ -92,6 +92,7 @@ I was sick.
 | 10/23/24 | worked on coding and debugging FindFoodPosts page, changed FindFoodPosts to navigate to Posts page and display food posts filtered by location there | OC | 260 |
 |10/25/24 | worked on FindFoodPosts and Posts pages, standup and recap | IC | 50 |
 | 10/25/24 | debugged FindFoodPosts and Posts so that the food posts are displayed after a location is chosen when filtering food posts, fixed a known defect in code | OC |330 |
+| 10/27/24 | worked on debugging FindFoodPosts and Posts page, helped merge to main with group | OC | 80 |
 
 ## Obstacles and how I will resolve them
 
