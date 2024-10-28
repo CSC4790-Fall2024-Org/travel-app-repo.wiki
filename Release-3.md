@@ -8,3 +8,7 @@ Dropdowns for signup page (5) - Erica
 Ability to create a post and get it added to firebase (8) - Isa 
 
 Find post page (8) - Madison
+
+
+TO DO
+- Add ability to select multiple options in food posts fields (restaurant can be both for lunch and dinner)
