@@ -13,5 +13,6 @@ Find post page (8) - Madison
 TO DO
 - Add ability to select multiple options in food posts fields (restaurant can be both for lunch and dinner)
 - Add filters (location, name, time, type, expense, dietary restrictions, num stars, description), some are text box some select and some multi select
+- fix sizing on sign up page - currently distorted/shrunk
 
 
