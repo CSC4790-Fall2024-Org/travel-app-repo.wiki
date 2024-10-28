@@ -48,7 +48,14 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 Attended Grace Hopper
-# Week 8 Log
+# Week 8 Log (Midterm week)
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24  | Discussed our demo 3 presentation and what we should be working on individually and how to move forward given feedback | IC | 50 |
+| 10/23/24  | Discussed our db path for finding posts and worked on dropdown feature | IC | 50 |
+| 10/25/24  | Finalized the signup page dropdown feature for all phone types | IC | 50 |
+| 10/27/24  | Merged our branches and discussed upcoming week | OC | 30 |
+| 10/28/24  | Worked on connecting the db to the find Food Post portion of app| IC | 50 |
+# Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
