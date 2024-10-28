@@ -93,6 +93,7 @@ I was sick.
 |10/25/24 | worked on FindFoodPosts and Posts pages, standup and recap | IC | 50 |
 | 10/25/24 | debugged FindFoodPosts and Posts so that the food posts are displayed after a location is chosen when filtering food posts, fixed a known defect in code | OC |330 |
 | 10/27/24 | worked on debugging FindFoodPosts and Posts page, helped merge to main with group | OC | 80 |
+| 10/28/24 | worked on debugging Posts page defect in query, discussed db fields with group and progress | IC | 50 |
 
 ## Obstacles and how I will resolve them
 
