@@ -61,8 +61,16 @@
 # Week 8 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10//24  |  |  |  mins |
-| 10//24  |  |  |  mins |
+| 10/23/24  | Discussed merging issues and planned tasks for week | IC | 50 mins |
+| 10/24/24  | Worked on dropdown buttons on Create Food Post page | OC | 50 mins |
+| 10/25/24  | Discussed errors and dropdown buttons for sign up page | IC | 50 mins |
+| 10/27/24  | Met with group to talk about firebase and mapped locations button to firestore | OC | 65 mins |
+| 10/28/24  | Finalized fields for food post, and started discussing future work | IC | 50 mins |
+
+# Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10//24  | | IC | 50 mins |
 
 
 
