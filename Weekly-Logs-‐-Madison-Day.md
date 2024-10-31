@@ -100,6 +100,8 @@ I was sick.
 # Week 9 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+|10/30/24 | discussed issue with Posts page query with group | IC | 40 |
+|10/30/24 | merged my code with main, pulled changes from main, etc | OC | 10 |
 
 ## Obstacles and how I will resolve them
 
