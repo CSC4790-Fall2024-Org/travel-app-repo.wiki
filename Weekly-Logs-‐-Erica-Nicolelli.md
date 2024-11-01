@@ -60,4 +60,4 @@ Attended Grace Hopper
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/30/24  | Worked with others on creating a post and finding a post given a location | IC | 50 |
-| 11/1/24  | Worked with others on finding a post given a location (only viewing posts from one location) | IC | 50 |
+| 11/1/24  | Worked with others on finding a post given a location (only viewing posts from one location) and discussed our final tasks following the conclusion of this release | IC | 50 |
