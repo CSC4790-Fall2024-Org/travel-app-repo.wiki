@@ -64,3 +64,10 @@
 | 10/27/24  | Met and reviewed all updates and merged code | OC  | 60 mins
 
 
+# Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | Sprint 9 planning | IC  | 50 mins
+| 10/30/24  | Worked together on bugs in app/starting on the sprint 9 tasks | IC  | 50 mins
+| 11/1/24  | Debugged post page and fixed filter for location, discussed additional tasks for end of sprint| IC  | 50 mins
+
