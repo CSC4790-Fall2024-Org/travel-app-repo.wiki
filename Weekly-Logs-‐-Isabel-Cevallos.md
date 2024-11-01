@@ -70,7 +70,10 @@
 # Week 9 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10//24  | | IC | 50 mins |
+| 10/30/24  | | IC | 50 mins |
+| 11/01/24  | | IC | 50 mins |
+| 11//24  | | OC | 60 mins |
+| 11/04/24  | | IC | 50 mins |
 
 
 
