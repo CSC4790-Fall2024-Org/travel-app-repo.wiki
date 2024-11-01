@@ -44,10 +44,9 @@
 | 10/6/24  | Further personalized errors and made the reset password that sent an email to the user allowing them to change their password | OC | 70 |
 | 10/6/24  | Finished the demo 2 presentation and tried to trouble shoot the email verification | OC | 180 |
 | 10/7/24  | Presented our demo 2 presentation | IC | 50 |
-# Week 7 Log
+# Week 7 Log (Grace Hopper)
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-Attended Grace Hopper
 # Week 8 Log (Midterm week)
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
