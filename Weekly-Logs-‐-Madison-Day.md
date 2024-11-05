@@ -103,6 +103,7 @@ I was sick.
 |10/30/24 | discussed issue with Posts page query with group | IC | 40 |
 |10/30/24 | merged my code with main, pulled changes from main, etc | OC | 10 |
 |11/1/24 | fixed issue with Posts, merged with main, discussed plan for weekend and ways to help eachother | IC & OC | 60|
+| 11/4/24 | demo with buddy group, drew diagram of poster with group | IC | 50 |
 
 ## Obstacles and how I will resolve them
 
