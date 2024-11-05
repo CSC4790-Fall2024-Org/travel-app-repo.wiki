@@ -70,10 +70,18 @@
 # Week 9 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/30/24  | | IC | 50 mins |
-| 11/01/24  | | IC | 50 mins |
-| 11//24  | | OC | 60 mins |
-| 11/04/24  | | IC | 50 mins |
+| 10/30/24  | Planed tasks for the week, discussed feasible functions| IC | 50 mins |
+| 11/01/24  | Merged and fixed errors| IC | 50 mins |
+| 11/03/24  | Finished the button ons create food page (included multi-select)| OC | 60 mins |
+| 11/04/24  | Looked at posters, designed our poster| IC | 50 mins |
+
+# Week 10 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/05/24  | | OC | 50 mins |
+| 11/06/24  | | IC | 50 mins |
+| 11/08/24  | | OC | 60 mins |
+| 11/11/24  | | IC | 50 mins |
 
 
 
