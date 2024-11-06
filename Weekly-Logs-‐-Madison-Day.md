@@ -104,12 +104,12 @@ I was sick.
 |10/30/24 | merged my code with main, pulled changes from main, etc | OC | 10 |
 |11/1/24 | fixed issue with Posts, merged with main, discussed plan for weekend and ways to help eachother | IC & OC | 60|
 | 11/4/24 | demo with buddy group, drew diagram of poster with group | IC | 50 |
-| 11/6/24 | added all fields for foodPosts to be pulled from db and displayed in Posts, fixed issue with imports in my code | IC & OC | 60 |
 
 ## Obstacles and how I will resolve them
 
 # Week 10 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 11/6/24 | added all fields for foodPosts to be pulled from db and displayed in Posts, fixed issue with imports in my code | IC & OC | 60 |
 
 ## Obstacles and how I will resolve them
