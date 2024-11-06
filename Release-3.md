@@ -25,6 +25,8 @@ Spring 9 Buddy team demo notes
 ### Sprint 10
 TO DO 
 - Erica working on CSS
-- Persistent login/maintaining user id throughout all of app after login 
+- Persistent login/maintaining user id throughout all of app after login (ella), also get this to be added to firebase when a post is made 
 - Updating the filters and dropdowns for make post and view post
+
+
 
