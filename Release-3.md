@@ -22,4 +22,9 @@ Spring 9 Buddy team demo notes
 - expo go screen blinking/shaky while signing up 
 - issue with description not showing, need to display attribute 
 
+### Sprint 10
+TO DO 
+- Erica working on CSS
+- Persistent login/maintaining user id throughout all of app after login 
+- Updating the filters and dropdowns for make post and view post
 
