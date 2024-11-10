@@ -71,3 +71,11 @@
 | 10/30/24  | Worked together on bugs in app/starting on the sprint 9 tasks | IC  | 50 mins
 | 11/1/24  | Debugged post page and fixed filter for location, discussed additional tasks for end of sprint| IC  | 50 mins
 
+# Week 10 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/4/24  | Sprint 10 planning and demo with buddy group | IC  | 50 mins
+| 11/6/24  | Worked together on bugs in app/starting on the sprint 10 tasks | IC  | 50 mins
+| 11/7/24  | Found out how to access current user id throughout the app once logged in, started to update the parameters to make/view post | OC  | 30 mins
+| 11/8/24  | Continued debugging and making progress on spring 10 tasks| IC  | 50 mins
+
