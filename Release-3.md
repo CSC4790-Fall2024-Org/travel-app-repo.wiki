@@ -16,7 +16,7 @@ TO DO
    - multi select: https://www.npmjs.com/package/react-native-sectioned-multi-select
 - fix sizing on sign up page - currently distorted/shrunk
 
-Spring 9 Buddy team demo notes
+Sprint 9 Buddy team demo notes
 - make year feature more clear - year studied/studying abroad
 - don't let the user accidentally post twice, change the navigation 
 - expo go screen blinking/shaky while signing up 
@@ -28,5 +28,8 @@ TO DO
 - Persistent login/maintaining user id throughout all of app after login (ella), also get this to be added to firebase when a post is made 
 - Updating the filters and dropdowns for make post and view post
 
+new tasks for sprint 10
+- Schedule alpha testers
+- Run test scenarios each sprint
 
 
