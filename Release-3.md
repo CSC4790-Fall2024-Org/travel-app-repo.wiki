@@ -32,4 +32,11 @@ new tasks for sprint 10
 - Schedule alpha testers
 - Run test scenarios each sprint
 
+### Sprint 11
+- make address and link to website be conditional, only show if added
+- user id make say the user name
+- add dietary restrictions here
+- also add stars
+- generally fix the page navigation
+
 
