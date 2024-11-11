@@ -31,6 +31,7 @@ TO DO
 new tasks for sprint 10
 - Schedule alpha testers
 - Run test scenarios each sprint
+Clarify what this means and ask how to document in class on 11/11
 
 ### Sprint 11
 - make address and link to website be conditional, only show if added
