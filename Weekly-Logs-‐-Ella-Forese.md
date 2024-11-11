@@ -78,4 +78,4 @@
 | 11/6/24  | Worked together on bugs in app/starting on the sprint 10 tasks | IC  | 50 mins
 | 11/7/24  | Found out how to access current user id throughout the app once logged in, started to update the parameters to make/view post | OC  | 30 mins
 | 11/8/24  | Continued debugging and making progress on spring 10 tasks| IC  | 50 mins
-
+| 11/10/24  | Merged all code, fixed inconsistencies in create and view post. Discussed bugs to fix. | OC  | 80 mins
