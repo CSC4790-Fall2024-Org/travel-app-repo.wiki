@@ -41,3 +41,11 @@ Clarify what this means and ask how to document in class on 11/11
 - generally fix the page navigation
 
 
+
+## Install:
+
+- npm install react-native-picker-select
+- npm install react-native-sectioned-multi-select
+- npm install react-native-vector-icons
+
+
