@@ -78,10 +78,18 @@
 # Week 10 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11/05/24  | | OC | 50 mins |
-| 11/06/24  | | IC | 50 mins |
-| 11/08/24  | | OC | 60 mins |
-| 11/11/24  | | IC | 50 mins |
+| 11/05/24  | Worked on solving merging conflicts and planning tasks for sprint | IC | 50 mins |
+| 11/08/24  | Added fields to create food page consistent with firestore | IC | 50 mins |
+| 11/10/24  | Added star component for rating in create food page | OC | 60 mins |
+| 11/11/24  |  | IC | 50 mins |
+
+# Week 11 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/13/24  |  | IC | 50 mins |
+| 11//24  |  | IC | 50 mins |
+| 11//24  |  | OC | 60 mins |
+| 11//24  |  | IC | 50 mins |
 
 
 
