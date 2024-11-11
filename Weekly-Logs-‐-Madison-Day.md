@@ -111,5 +111,9 @@ I was sick.
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/6/24 | added all fields for foodPosts to be pulled from db and displayed in Posts, fixed issue with imports in my code | IC & OC | 60 |
+| 11/8/24 | brainstormed issues with team, tried fixing my laptop issue | IC | 50 |
+| 11/10/24 | Ella and I merged everyone's branches and updated Posts and Create & View posts pages so that the attributes are all the same. We were writing the code/making commits on her laptop and through her github account due to my mouse issue. We made a plan for what to do this week | OC | 90 |
+
 
 ## Obstacles and how I will resolve them
+My mouse had issues last week, and then stopped working Thursday all together. I went to Tech Zone Friday and then again for about an hour on Saturday 11/9. They couldn't fix it, and said I should take it to Best Buy. I ordered a physical mouse from Amazon that is supposed to arrive Monday (so hopefully I could pick up from mail at school on Tuesday). That is what I will use in the mean time. Ella and I merged everyone's code and worked on code together with her laptop on Sunday, which actually was more efficient for what we did that day, fortunately. 
