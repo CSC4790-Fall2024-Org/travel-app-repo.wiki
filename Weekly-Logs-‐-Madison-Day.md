@@ -113,6 +113,7 @@ I was sick.
 | 11/6/24 | added all fields for foodPosts to be pulled from db and displayed in Posts, fixed issue with imports in my code | IC & OC | 60 |
 | 11/8/24 | brainstormed issues with team, tried fixing my laptop issue | IC | 50 |
 | 11/10/24 | Ella and I merged everyone's branches and updated Posts and Create & View posts pages so that the attributes are all the same. We were writing the code/making commits on her laptop and through her github account due to my mouse issue. We made a plan for what to do this week | OC | 90 |
+| 11/11/24 | updated Kanban and Wiki for sprint 11, helped with conditionals in Posts return statement | IC | 50 | 
 
 
 ## Obstacles and how I will resolve them
