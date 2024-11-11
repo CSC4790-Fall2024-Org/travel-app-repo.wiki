@@ -16,7 +16,7 @@ TO DO
    - multi select: https://www.npmjs.com/package/react-native-sectioned-multi-select
 - fix sizing on sign up page - currently distorted/shrunk
 
-Sprint 9 Buddy team demo notes
+Sprint 9 Buddy team demo notes (from Buddy team testing our app)
 - make year feature more clear - year studied/studying abroad
 - don't let the user accidentally post twice, change the navigation 
 - expo go screen blinking/shaky while signing up 
