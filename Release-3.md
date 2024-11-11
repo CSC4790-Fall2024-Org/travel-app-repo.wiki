@@ -29,7 +29,7 @@ TO DO
 - Updating the filters and dropdowns for make post and view post
 
 new tasks for sprint 10
-- Schedule alpha testers
+- Schedule alpha testers, have 2 people (one who went abroad and one who is going)
 - Run test scenarios each sprint
 Clarify what this means and ask how to document in class on 11/11
 
