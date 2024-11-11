@@ -60,3 +60,11 @@
 | ------------- | ------------- |------------- | ------------- |
 | 10/30/24  | Worked with others on creating a post and finding a post given a location | IC | 50 |
 | 11/1/24  | Worked with others on finding a post given a location (only viewing posts from one location) and discussed our final tasks following the conclusion of this release | IC | 50 |
+| 11/4/24  | Worked on css for profile, login, signup, and home pages | IC | 50 |
+# Week 10 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/6/24  | Worked to update the design of the profile page and sign in path | IC | 50 |
+| 11/8/24  | Worked on the CSS more, specifically creating drop downs for the the create and view posts pages | IC | 50 |
+| 11/10/24  | Worked to resolve merge issues with my branch and the main | OC | 90 |
+| 11/11/24  | Worked through issues and talked through plan for the week, further resolved issues, and worked on adding userId to the posts in the db | IC | 50 |
