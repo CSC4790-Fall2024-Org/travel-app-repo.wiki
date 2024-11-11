@@ -24,3 +24,6 @@ Met and troubleshot issues with the email verification, made and practiced prese
 
 # 10/27 Meeting
 Reviewed all our of updates and merged all code into main, resolving merge conflicts. Discussed some changes to the database for the posts fields. 
+
+# 11/10 Meeting
+Merged all code, fixed inconsistencies in create and view post. Discussed bugs to fix.
