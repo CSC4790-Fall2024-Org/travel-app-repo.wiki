@@ -81,13 +81,13 @@
 | 11/05/24  | Worked on solving merging conflicts and planning tasks for sprint | IC | 50 mins |
 | 11/08/24  | Added fields to create food page consistent with firestore | IC | 50 mins |
 | 11/10/24  | Added star component for rating in create food page | OC | 60 mins |
-| 11/11/24  |  | IC | 50 mins |
+| 11/11/24  | Planned tasks for last week, discussed testing| IC | 50 mins |
 
 # Week 11 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 11/12/24  | Modified code to display star rating a read variable in FindFoodPost | OC | 30 mins |
 | 11/13/24  |  | IC | 50 mins |
-| 11//24  |  | IC | 50 mins |
 | 11//24  |  | OC | 60 mins |
 | 11//24  |  | IC | 50 mins |
 
