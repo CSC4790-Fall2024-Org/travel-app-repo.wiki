@@ -51,7 +51,7 @@ Clarify what this means and ask how to document in class on 11/11
 
 Updating the expo SDK
 https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/
-run these two commands in studyguide in y9our vscode terminal
+run these two commands in studyguide in your vscode terminal
 
 npm install expo@latest
 
