@@ -54,6 +54,7 @@ https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/
 run these two commands in studyguide in y9our vscode terminal
 
 npm install expo@latest
+
 npx expo install --fix
 
 
