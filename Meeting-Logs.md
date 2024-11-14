@@ -27,3 +27,6 @@ Reviewed all our of updates and merged all code into main, resolving merge confl
 
 # 11/10 Meeting
 Merged all code, fixed inconsistencies in create and view post. Discussed bugs to fix.
+
+# 11/14
+Fixed changes to dropdowns that were impacted by the expo update. Wrote more queries to pull specific info from the firebase for view posts and view profile. Discussed questions for alpha testers.
