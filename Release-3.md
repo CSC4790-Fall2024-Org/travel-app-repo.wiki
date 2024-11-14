@@ -58,17 +58,9 @@ npm install expo@latest
 npx expo install --fix
 
 
-## Alpha Testers
+# Alpha Testers
 
-# Test Perspective of someone who is abroad
-
-What they liked? 
-
-Obstacles/unhappy paths ran  into:
-
-Suggestions for improvement: 
-
-# Test Perspective of someone who previously went abroad
+## Test Perspective of someone who is abroad
 
 What they liked? 
 
@@ -76,7 +68,15 @@ Obstacles/unhappy paths ran  into:
 
 Suggestions for improvement: 
 
-# Test Perspective of someone who is going abroad in the future
+## Test Perspective of someone who previously went abroad
+
+What they liked? 
+
+Obstacles/unhappy paths ran  into:
+
+Suggestions for improvement: 
+
+## Test Perspective of someone who is going abroad in the future
 
 What they liked? 
 
