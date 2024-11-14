@@ -116,6 +116,7 @@ I was sick.
 | 11/11/24 | updated Kanban and Wiki for sprint 11, helped with conditionals in Posts return statement | IC | 50 | 
 | 11/13/24 | updated app and code to new expo go version, worked on addressing expo go update issue, worked on Posts | IC | 50 |
 |11/13/24 | worked on getting user names and years from db to display for each post in Posts after finding food posts, imports and recloned github repo to my old laptop (now fixed) bc I can't use my new laptop now due to mouse | OC | 135 |
+| 11/14/24 | worked on debugging issue displaying user name with their posts, debugging expo update issues | OC | 80 | 
 
 
 ## Obstacles and how I will resolve them
