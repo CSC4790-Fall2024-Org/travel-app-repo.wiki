@@ -72,3 +72,5 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/13/24  | Fixed issues associated with updating the expo go app | IC | 50 |
+| 11/14/24  | Correctly implemented the view your own posts section of UserPosts, added a country flag API for profile, added project logo to the app demo page  | OC | 100 |
+| 11/15/24  | Discussed individual work and began the project poster | IC | 50 |
