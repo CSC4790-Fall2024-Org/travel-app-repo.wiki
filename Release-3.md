@@ -1,6 +1,6 @@
 # Release 3 Artifacts
 
-- A full working path through the application is expected. The shallow trench must be functional.
+## A full working path through the application is expected. The shallow trench must be functional.
 
 ## Test Scenarios 
 A listing of scenarios that are being used to manually test the application,
@@ -9,7 +9,8 @@ were run. Strive to execute the tests at least once per sprint. Use a table on y
 present this info. Automated unit tests may be used in lieu of manual tests, but manual ones
 are sufficient.
 
-## Alpha Test results – Engage with several stakeholders/users who will serve as alpha testers for
+## Alpha Test results 
+– Engage with several stakeholders/users who will serve as alpha testers for
 the application. Ask them to use the application and provide feedback. Submit a thorough
 report on your wiki that details
   - who the alpha testers were and how much time they spent testing the app
@@ -50,7 +51,7 @@ Suggestions for improvement:
 
 
 
-## Release 3 notes
+# Release 3 notes
 
 ### Sprint 8 
 Correct email verification (8) - Ella
