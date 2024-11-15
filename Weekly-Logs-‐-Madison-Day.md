@@ -117,6 +117,8 @@ I was sick.
 | 11/13/24 | updated app and code to new expo go version, worked on addressing expo go update issue, worked on Posts | IC | 50 |
 |11/13/24 | worked on getting user names and years from db to display for each post in Posts after finding food posts, imports and recloned github repo to my old laptop (now fixed) bc I can't use my new laptop now due to mouse | OC | 135 |
 | 11/14/24 | worked on debugging issue displaying user name with their posts, debugging expo update issues | OC | 80 | 
+| 11/15/24 | worked on getting info about who made a post when a post is viewed  | IC| 50 |
+| 11/15/24 | fixed issue with user info being displayed for posts by writing code in CreateFoodPosts and Posts that automatically includes the user's name, yr, and city visited as fields of the post doc in the db | OC| 255|
 
 
 ## Obstacles and how I will resolve them
