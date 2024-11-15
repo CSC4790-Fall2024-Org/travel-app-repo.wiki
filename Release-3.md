@@ -1,21 +1,51 @@
 # Release 3 Artifacts
 
-- A full working path through the application is expected. The shallow trench must be
-functional.
+- A full working path through the application is expected. The shallow trench must be functional.
 
-- Test Scenarios – A listing of scenarios that are being used to manually test the application,
+## Test Scenarios 
+A listing of scenarios that are being used to manually test the application,
 with indications of which ones are passing/failing. Organize the pass/fail results by date tests
 were run. Strive to execute the tests at least once per sprint. Use a table on your Wiki to
 present this info. Automated unit tests may be used in lieu of manual tests, but manual ones
 are sufficient.
 
-- Alpha Test results – Engage with several stakeholders/users who will serve as alpha testers for
+## Alpha Test results – Engage with several stakeholders/users who will serve as alpha testers for
 the application. Ask them to use the application and provide feedback. Submit a thorough
 report on your wiki that details
   - who the alpha testers were and how much time they spent testing the app
   - what the testers discovered, i.e., their feedback on the app, including problems and
     suggestions
   - how you will address their feedback for the Final Release
+
+
+## Alpha Testers
+
+### Test Perspective of someone who is abroad
+
+What they liked? 
+
+Obstacles/unhappy paths ran  into:
+
+Suggestions for improvement: 
+
+### Test Perspective of someone who previously went abroad
+
+What they liked? 
+
+Obstacles/unhappy paths ran  into:
+
+Suggestions for improvement: 
+
+### Test Perspective of someone who is going abroad in the future
+
+What they liked? 
+
+Obstacles/unhappy paths ran  into:
+
+Suggestions for improvement: 
+
+
+
 
 
 
@@ -80,35 +110,5 @@ run these two commands in studyguide in your vscode terminal
 npm install expo@latest
 
 npx expo install --fix
-
-
-# Alpha Testers
-
-## Test Perspective of someone who is abroad
-
-What they liked? 
-
-Obstacles/unhappy paths ran  into:
-
-Suggestions for improvement: 
-
-## Test Perspective of someone who previously went abroad
-
-What they liked? 
-
-Obstacles/unhappy paths ran  into:
-
-Suggestions for improvement: 
-
-## Test Perspective of someone who is going abroad in the future
-
-What they liked? 
-
-Obstacles/unhappy paths ran  into:
-
-Suggestions for improvement: 
-
-
-
 
 
