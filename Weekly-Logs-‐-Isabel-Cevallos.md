@@ -90,7 +90,7 @@
 | 11/13/24  | started poster and discussed tasks | IC | 50 mins |
 | 11/14/24  | Fixed dropdown buttons in create food posts and other expo related issues | OC | 60 mins |
 | 11/15/24  | Fixed merging conflicts and discussed presentation | IC | 50 mins |
-| 11/15/24  | Fixed sign up buttons and view from create food post, met with group and prepared for presentation | IC | 70 mins |
+| 11/17/24  | Fixed sign up buttons and view from create food post, met with group and prepared for presentation | IC | 70 mins |
 
 
 
