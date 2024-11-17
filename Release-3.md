@@ -101,7 +101,6 @@ Clarify what this means and ask how to document in class on 11/11
 - //npm install react-native-sectioned-multi-select
 - //npm install react-native-vector-icons 
 - npm install react-native-dropdown-picker
-- npm install react-native-keyboard-aware-scroll-view
 
 
 Updating the expo SDK
