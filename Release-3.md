@@ -105,6 +105,16 @@ Clarify what this means and ask how to document in class on 11/11
 - generally fix the page navigation
 
 
+## Demo
+
+https://github.com/user-attachments/assets/8cd30cf4-6ab2-4f70-8267-e8413dba9b73
+
+
+
+https://github.com/user-attachments/assets/97592d49-34a9-4e92-9ac6-7f03c8383854
+
+
+
 
 ## Install:
 
