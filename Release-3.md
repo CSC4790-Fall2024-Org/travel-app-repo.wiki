@@ -9,6 +9,17 @@ were run. Strive to execute the tests at least once per sprint. Use a table on y
 present this info. Automated unit tests may be used in lieu of manual tests, but manual ones
 are sufficient.
 
+| Date | Sprint | Test | Result | Feedback |
+| ------------- | ------------- |------------- | ------------- | ------------- |
+| 10/25 | 8 | Being able to sign up and getting verified for a edu email | passed | only able to sign up with edu email and it sent a verification email |
+| 11/01 | 9 | Being able to see posts by location | passed | you can access the posts by location |
+| 11/06  | 10 | Creating posts and displaying posts with all the necessary features (user, post info, location) | failed | the information was posted correctly, but the user and location is showing as id instead of the actual word |
+| 11/13 | 11 | Trying to sign up and create posts to simulate what a user would do (before doing the alpha test) | failed | buttons not working due to new expo architecture | 
+| 11/17  | 11 | Creating posts and displaying posts with all the necessary features (user, post info, location) | passed | all of the information is correctly displayed including location and user in view posts page |
+| 11/17  | 11 | Trying to sign up and create posts to simulate what a user would do | passed | buttons were fixed |
+
+
+
 ## Alpha Test results 
 – Engage with several stakeholders/users who will serve as alpha testers for
 the application. Ask them to use the application and provide feedback. Submit a thorough
