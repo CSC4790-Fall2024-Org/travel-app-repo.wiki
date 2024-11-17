@@ -30,3 +30,6 @@ Merged all code, fixed inconsistencies in create and view post. Discussed bugs t
 
 # 11/14 Meeting
 Fixed changes to dropdowns that were impacted by the expo update. Wrote more queries to pull specific info from the firebase for view posts and view profile. Discussed questions for alpha testers.
+
+# 11/17 Meeting
+Finalized draft of poster, merged all code and fixed bugs and merge conflicts, created demo presentation.
