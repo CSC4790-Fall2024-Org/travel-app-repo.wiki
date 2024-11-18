@@ -93,6 +93,16 @@
 | 11/17/24  | Fixed sign up buttons and view from create food post, met with group and prepared for presentation | IC | 70 mins |
 | 11/18/24  | Presented and received feedback | IC | 50 mins |
 
+# Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11//24  |  | OC | 30 mins |
+| 11//24  |  | IC | 50 mins |
+| 11//24  |  | OC | 60 mins |
+| 11//24  |  | IC | 50 mins |
+| 11//24  |  | IC | 70 mins |
+| 11//24  |  | IC | 50 mins |
+
 
 
 
