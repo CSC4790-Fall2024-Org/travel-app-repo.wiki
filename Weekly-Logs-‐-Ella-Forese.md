@@ -89,5 +89,11 @@
 | 11/13/24  | Working on sprint 11 tasks, debugging issue with pulling info like location city using the location id from posts | IC  | 50 mins
 | 11/14/24  | Added view your own post page | OC  | 60 mins
 | 11/15/24  | Merged code, debugging, made plan for alpha testers | IC  | 50 mins
+| 11/17/24 | Finalized draft of poster, merged all code and fixed bugs and merge conflicts, created demo presentation. | OC | 120 mins
+| 11/17/24  | Fixed sign up bugs | OC  | 45 mins
+| 11/18/24  | Presented and viewed other groups release 3 presentations | IC  | 50 mins
+
+
+
 
 
