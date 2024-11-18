@@ -79,3 +79,15 @@
 | 11/7/24  | Found out how to access current user id throughout the app once logged in, started to update the parameters to make/view post | OC  | 30 mins
 | 11/8/24  | Continued debugging and making progress on spring 10 tasks| IC  | 50 mins
 | 11/10/24  | Merged all code, fixed inconsistencies in create and view post. Discussed bugs to fix. | OC  | 80 mins
+
+
+
+# Week 11 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | Sprint 11 planning and merging code from previous sprint, worked through issues associated with expo update | IC  | 50 mins
+| 11/13/24  | Working on sprint 11 tasks, debugging issue with pulling info like location city using the location id from posts | IC  | 50 mins
+| 11/14/24  | Added view your own post page | OC  | 60 mins
+| 11/15/24  | Merged code, debugging, made plan for alpha testers | IC  | 50 mins
+
+
