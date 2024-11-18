@@ -114,6 +114,12 @@ I was sick.
 | 11/8/24 | brainstormed issues with team, tried fixing my laptop issue | IC | 50 |
 | 11/10/24 | Ella and I merged everyone's branches and updated Posts and Create & View posts pages so that the attributes are all the same. We were writing the code/making commits on her laptop and through her github account due to my mouse issue. We made a plan for what to do this week | OC | 90 |
 | 11/11/24 | updated Kanban and Wiki for sprint 11, helped with conditionals in Posts return statement | IC | 50 | 
+
+## Obstacles and how I will resolve them
+My mouse had issues last week, and then stopped working Thursday all together. I went to Tech Zone Friday and then again for about an hour on Saturday 11/9. They couldn't fix it, and said I should take it to Best Buy. I ordered a physical mouse from Amazon that is supposed to arrive Monday (so hopefully I could pick up from mail at school on Tuesday). That is what I will use in the mean time. Ella and I merged everyone's code and worked on code together with her laptop on Sunday, which actually was more efficient for what we did that day, fortunately. Since the mouse didn't come by 11/12, I recloned the repo and am using my old laptop which has been fixed now,, until the mouse comes.
+
+
+# Week 11 Log
 | 11/13/24 | updated app and code to new expo go version, worked on addressing expo go update issue, worked on Posts | IC | 50 |
 |11/13/24 | worked on getting user names and years from db to display for each post in Posts after finding food posts, imports and recloned github repo to my old laptop (now fixed) bc I can't use my new laptop now due to mouse | OC | 135 |
 | 11/14/24 | worked on debugging issue displaying user name with their posts, debugging expo update issues | OC | 80 | 
@@ -126,4 +132,4 @@ I was sick.
 
 
 ## Obstacles and how I will resolve them
-My mouse had issues last week, and then stopped working Thursday all together. I went to Tech Zone Friday and then again for about an hour on Saturday 11/9. They couldn't fix it, and said I should take it to Best Buy. I ordered a physical mouse from Amazon that is supposed to arrive Monday (so hopefully I could pick up from mail at school on Tuesday). That is what I will use in the mean time. Ella and I merged everyone's code and worked on code together with her laptop on Sunday, which actually was more efficient for what we did that day, fortunately. Since the mouse didn't come by 11/12, I recloned the repo and am using my old laptop which has been fixed now,, until the mouse comes.
+I am using my old laptop because the process of reclonign took a long time. Will try to switch over after release 3 demo to my new laptop now that I have a mouse
