@@ -75,3 +75,5 @@
 | 11/14/24  | Correctly implemented the view your own posts section of UserPosts, added a country flag API for profile, added project logo to the app demo page  | OC | 100 |
 | 11/15/24  | Discussed individual work and began the project poster | IC | 50 |
 | 11/16/24  | Worked on the group poster | OC | 45 |
+| 11/17/24  | Met with group to discuss demo 3 presentation and finalize code | OC | 75 |
+| 11/18/24  | Demo 3 presentation | IC | 50 |
