@@ -31,35 +31,52 @@ report on your wiki that details
 
 
 ## Alpha Testers
+Aphrodite Dimopolous (went abroad), Tana Benitez, Quinn Johnston, Kristina Copper, Maddie Guilliano (currently abroad)
 
 ### Test Perspective of someone who is abroad
 
 What they liked? 
+- Only available to verified university students
+- Simple sign up/login
+- Ability to view posts by location and/or expense range
+- Inclusion of dietary restrictions (one of our testers has dietary restrictions so they really enjoyed this feature)
+- Inclusion of specific programs and multiple cities per country 
 
-Obstacles/unhappy paths ran  into:
+Obstacles/unhappy paths ran into:
+- View posters university 
+- Ability to view posters age and specific program
 
 Suggestions for improvement: 
+- Potential inclusion of coupons or discounts specifically for students 
+- More CSS and design changes 
 
 ### Test Perspective of someone who previously went abroad
 
 What they liked? 
+- Emails verified for users and programs were specific for Villanova students 
+- Many filters
 
-Obstacles/unhappy paths ran  into:
+Obstacles/unhappy paths ran into:
+- Preferred automatic sign in 
+- Ability to view a posters university  
 
 Suggestions for improvement: 
 
 ### Test Perspective of someone who is going abroad in the future
 
 What they liked? 
+- Enjoyed the program specification 
+- Ability to leave a description
+- Ability to comment 
 
 Obstacles/unhappy paths ran  into:
+- Notifications for user when another user comments
+- Ability to views a posters age (for countries with stricter age requirements)
 
 Suggestions for improvement: 
-
-
-
-
-
+- Ability to view posts by most recent or being able to see when the post was posted
+- Ability to view someones major
+- Ability to view the specific program (if they had an internship)
 
 
 # Release 3 notes
