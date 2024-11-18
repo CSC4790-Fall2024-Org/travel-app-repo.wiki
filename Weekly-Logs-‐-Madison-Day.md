@@ -119,6 +119,10 @@ I was sick.
 | 11/14/24 | worked on debugging issue displaying user name with their posts, debugging expo update issues | OC | 80 | 
 | 11/15/24 | worked on getting info about who made a post when a post is viewed  | IC| 50 |
 | 11/15/24 | fixed issue with user info being displayed for posts by writing code in CreateFoodPosts and Posts that automatically includes the user's name, yr, and city visited as fields of the post doc in the db | OC| 255|
+| 11/16/24 | merged my changes with main, fixed issues that came up while merging, edited how diet restrictions are saved in CreateFoodPosts to have spaces in between diet restrictions listed when viewing posts with multiple restrictions, cleaned up code | OC | 70 |
+| 11/17/24 | prepped for presentation with group, release 3 ppt, removed location id and user id from viewing posts, last min code changes and merging | OC | 40 | 
+| 11/18/24 | practice for presentation before class | OC | 10 |
+| 11/18/24 | demo and view other demos | IC | 50 |
 
 
 ## Obstacles and how I will resolve them
