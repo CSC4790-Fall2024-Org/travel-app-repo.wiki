@@ -77,3 +77,7 @@
 | 11/16/24  | Worked on the group poster | OC | 45 |
 | 11/17/24  | Met with group to discuss demo 3 presentation and finalize code | OC | 75 |
 | 11/18/24  | Demo 3 presentation | IC | 50 |
+# Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/20/24  | Watched the last demo 3 presentation and discussed our individual tasks going forward | IC | 50 |
