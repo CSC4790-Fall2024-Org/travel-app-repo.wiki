@@ -18,13 +18,15 @@
 * Display the location 
 * Display link as optional
 
-### Repeat pages for stays and activities - Madison?
+### Repeat pages for stays and activities - Isa and Madison?
 * if we can get into relatively good spot by end of this weekend
 
 
 ### Navigation - fix for all pages - should we do this all together? 
 * no back nav to login from profile 
 * no back nav after your press create post
+
+### Creating filters
 
 
 ## TO TEST
