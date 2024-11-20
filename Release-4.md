@@ -5,8 +5,11 @@
 ### Login - done 
 ### Profile page - Erica?
 * improve flag picture quality
-* Make it so when you click create a post or view posts or view your posts it doesnt block other text 
+* Make it so when you click create a post or view posts or view your posts it doesn't block other text 
 * Add scroll view
+### Change select location - Erica
+
+
 ### Create food post - Isa?
 * change font 
 * change navigation
