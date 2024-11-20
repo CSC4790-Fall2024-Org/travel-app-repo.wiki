@@ -31,6 +31,10 @@
 * forgot password
 * All page navigation
 
+## Cleanup  
+* remove all excess comments and unused code
+* determine which specific imports we actually use, remove those we aren't using
+
 ## QUESTION 
 * Do we want to leave on expo go or try to deploy? 
 
