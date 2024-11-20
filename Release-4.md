@@ -3,26 +3,26 @@
 ### Home page - done
 ### Sign up - done
 ### Login - done 
-### Profile page 
+### Profile page - Erica?
 * improve flag picture quality
 * Make it so when you click create a post or view posts or view your posts it doesnt block other text 
 * Add scroll view
-### Create food post
+### Create food post - Isa?
 * change font 
 * change navigation
-### View posts
+### View posts - Ella?
 * improve CSS, make tighter so each post looks like one entity, add color maybe
 
-### View your posts
+### View your posts - Ella?
 * Improve CSS
 * Display the location 
 * Display link as optional
 
-### Repeat pages for stays and activities 
+### Repeat pages for stays and activities - Madison?
 * if we can get into relatively good spot by end of this weekend
 
 
-### Navigation - fix for all pages
+### Navigation - fix for all pages - should we do this all together? 
 * no back nav to login from profile 
 * no back nav after your press create post
 
