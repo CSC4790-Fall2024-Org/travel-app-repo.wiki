@@ -1,0 +1,31 @@
+# Run through of final app/sprint 12 planning/final features to implement
+
+### Home page - done
+### Sign up - done
+### Login - done 
+### Profile page 
+* improve flag picture quality
+* Make it so when you click create a post or view posts or view your posts it doesnt block other text 
+* Add scroll view
+### Create food post
+* change font 
+* change navigation
+### View posts
+* improve CSS, make tighter so each post looks like one entity, add color maybe
+
+### View your posts
+* Improve CSS
+* Display the location 
+* Display link as optional
+
+### Repeat pages for stays and activities 
+* if we can get into relatively good spot by end of this weekend
+
+
+### Navigation - fix for all pages
+* no back nav to login from profile 
+* no back nav after your press create post
+
+
+### To test 
+forgot password
