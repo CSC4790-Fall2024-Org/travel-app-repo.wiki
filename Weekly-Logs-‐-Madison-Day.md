@@ -132,6 +132,34 @@ My mouse had issues last week, and then stopped working Thursday all together. I
 | 11/18/24 | practice for presentation before class | OC | 10 |
 | 11/18/24 | demo and view other demos | IC | 50 |
 
-
 ## Obstacles and how I will resolve them
 I am using my old laptop because the process of reclonign took a long time. Will try to switch over after release 3 demo to my new laptop now that I have a mouse
+
+
+# Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/20/24 | release 3 retrospective, final release planning and decision making as group | IC | 50 |
+| 11/20/24 | created/coded ActivitiesPosts & StayPosts pages to do filtering and display of activities and stay posts, respectively; worked on navigation to those pages from FindActivitiesPosts & FindStayPosts, respectively; renamed Posts as FoodPosts for clarification; updated App.js to reflect these changes and updated navigation of pages; set up new local repo and connected to my branch to resolve issue opening app | OC | 90 |
+
+
+## Obstacles and how I will resolve them
+Issue getting my repo updated on my new laptop now that I have a mouse to use. Ms. Obermyer helped me address issue of my repo being saved in OneDrive causing problem. Moving the folder was taking really long time to load. Recloned repo and saved it to harddrive locally instead of in OneDrive. Set up connection to my branch from new local spot on harddrive. 
+
+
+# Week 13 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/7/24 | presentation for release 2, release 2 retrospective | IC | 50 |
+
+## Obstacles and how I will resolve them
+
+
+
+# Week 14 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+|  |  | IC |  |
+
+## Obstacles and how I will resolve them
+
