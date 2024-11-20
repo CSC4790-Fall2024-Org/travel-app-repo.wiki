@@ -27,8 +27,9 @@
 * no back nav after your press create post
 
 
-### To test 
-forgot password
+## TO TEST
+* forgot password
+* All page navigation
 
 ## QUESTION 
 * Do we want to leave on expo go or try to deploy? 
