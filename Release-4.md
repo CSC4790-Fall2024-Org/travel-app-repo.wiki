@@ -29,3 +29,11 @@
 
 ### To test 
 forgot password
+
+## QUESTION 
+* Do we want to leave on expo go or try to deploy? 
+
+
+## Other to do 
+* Finish poster
+* Make lightning talks presentation and speech 
