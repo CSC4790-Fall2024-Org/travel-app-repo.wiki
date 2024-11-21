@@ -141,6 +141,7 @@ I am using my old laptop because the process of reclonign took a long time. Will
 | ------------- | ------------- |------------- | ------------- |
 | 11/20/24 | release 3 retrospective, final release planning and decision making as group | IC | 50 |
 | 11/20/24 | created/coded ActivitiesPosts & StayPosts pages to do filtering and display of activities and stay posts, respectively; worked on navigation to those pages from FindActivitiesPosts & FindStayPosts, respectively; renamed Posts as FoodPosts for clarification; updated App.js to reflect these changes and updated navigation of pages; set up new local repo and connected to my branch to resolve issue opening app | OC | 108 |
+| 11/21/24 | added correct variables to StayPosts, made changes to Food related pages to get address displayed for food posts, updated CreateStays to match, fixed some navigation issues | OC | 60 |
 
 
 ## Obstacles and how I will resolve them
