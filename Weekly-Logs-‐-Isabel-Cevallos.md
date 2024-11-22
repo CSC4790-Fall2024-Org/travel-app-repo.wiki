@@ -96,12 +96,12 @@
 # Week 12 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11//24  |  | OC | 30 mins |
-| 11//24  |  | IC | 50 mins |
-| 11//24  |  | OC | 60 mins |
-| 11//24  |  | IC | 50 mins |
-| 11//24  |  | IC | 70 mins |
-| 11//24  |  | IC | 50 mins |
+| 11/20/24  | Discussed next steps, divided work, set deadlines | IC | 50 mins |
+| 11/20/24  | Created Stays Post page | OC | 30 mins |
+| 11/21/24  | Created Activities Post page | OC | 60 mins |
+| 11/22/24  |  | IC | 50 mins |
+| 11//24  |  |  |  mins |
+| 11//24  |  |  |  mins |
 
 
 
