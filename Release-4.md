@@ -20,6 +20,7 @@
 * Improve CSS
 * Display the location 
 * Display link as optional
+* Make it so all user posts from all categories are shown
 
 ### Repeat pages for stays and activities - Isa and Madison?
 * if we can get into relatively good spot by end of this weekend
