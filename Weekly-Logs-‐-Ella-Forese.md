@@ -94,6 +94,25 @@
 | 11/18/24  | Presented and viewed other groups release 3 presentations | IC  | 50 mins
 
 
+# Week 11 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | Sprint 11 planning and merging code from previous sprint, worked through issues associated with expo update | IC  | 50 mins
+| 11/13/24  | Working on sprint 11 tasks, debugging issue with pulling info like location city using the location id from posts | IC  | 50 mins
+| 11/14/24  | Added view your own post page | OC  | 60 mins
+| 11/15/24  | Merged code, debugging, made plan for alpha testers | IC  | 50 mins
+| 11/17/24 | Finalized draft of poster, merged all code and fixed bugs and merge conflicts, created demo presentation. | OC | 120 mins
+| 11/17/24  | Fixed sign up bugs | OC  | 45 mins
+| 11/18/24  | Presented and viewed other groups release 3 presentations | IC  | 50 mins
+
+# Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/20/24  | Sprint 12 planning, discussed final deliverables and planned all individual work | IC  | 50 mins
+| 11/21/24  | Worked on improving CSS for view posts and view own posts | OC  | 90 mins
+| 11/22/24  | Discussed progress since previous class and merged all code, evaluated plan for work over the break  | IC  | 50 mins
+| 11/22/24  | Looked into bugs on view your own posts page | OC  | 60 mins
+
 
 
 
