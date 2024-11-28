@@ -81,3 +81,9 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/20/24  | Watched the last demo 3 presentation and discussed our individual tasks going forward | IC | 50 |
+| 11/22/24  | Discussed our comments from the demo 3 release and divided work up for Thanksgiving break | IC | 50 |
+| 11/24/24  | Worked on the profile page so that when the dropdown is displayed it does not overlap with any text | OC | 60 |
+| 11/25/24  | Worked on the profile page flag to make it clearer and updated the overall layout of the page | OC | 60 |
+# Week 13 Log (Thanksgiving week)
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
