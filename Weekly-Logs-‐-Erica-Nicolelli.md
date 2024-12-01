@@ -87,3 +87,5 @@
 # Week 13 Log (Thanksgiving week)
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| 11/29/24  | Finished the CSS for the demo, login, signin, and profile pages | OC | 150 |
+| 11/30/24  | Worked on the project poster and the lightning talk slides  | OC | 60 |
