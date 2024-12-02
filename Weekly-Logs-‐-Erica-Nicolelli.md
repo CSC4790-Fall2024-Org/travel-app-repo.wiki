@@ -89,3 +89,5 @@
 | ------------- | ------------- |------------- | ------------- |
 | 11/29/24  | Finished the CSS for the demo, login, signin, and profile pages | OC | 150 |
 | 11/30/24  | Worked on the project poster and the lightning talk slides  | OC | 60 |
+| 11/30/24  | Worked on the project poster and the lightning talk slides  | OC | 60 |
+| 11/30/24  | Worked on the project poster and the lightning talk slides  | OC | 60 |
