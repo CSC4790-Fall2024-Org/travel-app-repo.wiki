@@ -142,6 +142,8 @@ I am using my old laptop because the process of reclonign took a long time. Will
 | 11/20/24 | release 3 retrospective, final release planning and decision making as group | IC | 50 |
 | 11/20/24 | created/coded ActivitiesPosts & StayPosts pages to do filtering and display of activities and stay posts, respectively; worked on navigation to those pages from FindActivitiesPosts & FindStayPosts, respectively; renamed Posts as FoodPosts for clarification; updated App.js to reflect these changes and updated navigation of pages; set up new local repo and connected to my branch to resolve issue opening app | OC | 108 |
 | 11/21/24 | added correct variables to StayPosts, made changes to Food related pages to get address displayed for food posts, updated CreateStays to match, fixed some navigation issues | OC | 60 |
+| 11/22/24 | working on StayPosts, FoodPosts, ActivitiesPosts, Creating Post pages code | IC | 50|
+| 11/25/24 | discussed plan for weekend remotely, talked through code options | OC | 25 |
 
 
 ## Obstacles and how I will resolve them
@@ -151,7 +153,8 @@ Issue getting my repo updated on my new laptop now that I have a mouse to use. M
 # Week 13 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/7/24 | presentation for release 2, release 2 retrospective | IC | 50 |
+| 11/29/24 | working on filters | OC | 40 |
+| 12/1/24 | working on filters, discussing plans | OC | 120 |
 
 ## Obstacles and how I will resolve them
 
