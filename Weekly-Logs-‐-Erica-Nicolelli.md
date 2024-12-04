@@ -95,3 +95,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 12/3/24  | Met with group to finalize lightning slides and speech as well as practice presentation  | OC | 45 |
+| 12/4/24  | Practiced our lightning talk in class and discussed our final code tasks  | IC | 50 |
