@@ -91,3 +91,7 @@
 | 11/30/24  | Worked on the project poster and the lightning talk slides  | OC | 60 |
 | 12/1/24  | Committed all changes to GitHub and worked on the lightning talk speech  | OC | 60 |
 | 12/2/24  | Worked with group and finalized the poster, lightning slides, and the lightning speech  | IC | 50 |
+# Week 14 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 12/3/24  | Met with group to finalize lightning slides and speech as well as practice presentation  | OC | 45 |
