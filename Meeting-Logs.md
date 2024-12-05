@@ -1,5 +1,4 @@
 # 9/5 Meeting
-
 We created out user stories and prioritized the shallow trench. 
 We also spoke about story point estimates. 
 Every team member attended the meeting.
@@ -34,8 +33,8 @@ Fixed changes to dropdowns that were impacted by the expo update. Wrote more que
 # 11/17 Meeting
 Finalized draft of poster, merged all code and fixed bugs and merge conflicts, created demo presentation.
 
-#12/3
+# 12/3 Meeting
 Met to discuss the practice lightning talk and practice timing for the 90 seconds
 
-#12/5
+# 12/5 Meeting
 Met to discuss the lightning talk and our presentation for tomorrow. Finalized CSS and all code for the final presentation
