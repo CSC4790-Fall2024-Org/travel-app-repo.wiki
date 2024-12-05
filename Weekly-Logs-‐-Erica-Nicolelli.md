@@ -96,3 +96,4 @@
 | ------------- | ------------- |------------- | ------------- |
 | 12/3/24  | Met with group to finalize lightning slides and speech as well as practice presentation  | OC | 45 |
 | 12/4/24  | Practiced our lightning talk in class and discussed our final code tasks  | IC | 50 |
+| 12/5/24  | Met with group to work on final code and discuss our final presentation tomorrow | OC | 60 |
