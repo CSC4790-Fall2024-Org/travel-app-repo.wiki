@@ -1,4 +1,4 @@
-### Welcome to the travel-app-repo wiki!
+# Welcome to the travel-app-repo wiki!
 
 ### App Demo
 
