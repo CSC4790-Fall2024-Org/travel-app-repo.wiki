@@ -33,3 +33,6 @@ Fixed changes to dropdowns that were impacted by the expo update. Wrote more que
 
 # 11/17 Meeting
 Finalized draft of poster, merged all code and fixed bugs and merge conflicts, created demo presentation.
+
+#12/5
+Met to discuss the lightning talk and our presentation for tomorrow. Finalized CSS and all code for the final presentation
