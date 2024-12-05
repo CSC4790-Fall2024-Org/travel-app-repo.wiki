@@ -1,4 +1,6 @@
-Welcome to the travel-app-repo wiki!
+### Welcome to the travel-app-repo wiki!
+
+### App Demo
 
 ### Final Abstract (12/2):
 StudyGuide is an application to connect study abroad and exchange students so that they can share recommendations for activities and places to stay and eat when traveling. The recommendations are uniquely  helpful for students studying abroad or on exchange because they will be written by other students who generally share similar budgets and interests. The recommendations are organized by the city, and there are additional filters available for students to find recommendations applicable to where they will be traveling and their personal priorities.
