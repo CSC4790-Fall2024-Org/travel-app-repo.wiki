@@ -17,7 +17,8 @@ are sufficient.
 | 11/13 | 11 | * Trying to sign up and create posts to simulate what a user would do (before doing the alpha test) | failed | buttons not working due to new expo architecture | 
 | 11/17  | 11 | * Creating posts and displaying posts with all the necessary features (user, post info, location) | passed | all of the information is correctly displayed including location and user in view posts page |
 | 11/17  | 11 | * Trying to sign up and create posts to simulate what a user would do | passed | buttons were fixed |
- \* Test Scenarios that initially failed but were later fixed
+ 
+\* Test Scenarios that initially failed but were later fixed
 
 ## Alpha Test results 
 – Engage with several stakeholders/users who will serve as alpha testers for
