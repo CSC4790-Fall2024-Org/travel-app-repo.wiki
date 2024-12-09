@@ -1,12 +1,10 @@
 # Reflection 
 * What went well with project?
-
-We eventually delegated and all used our different strengths well, making us more efficient. We made reasonable and realistic choices on scope for each release. We communicated well in person and also via text message. 
+* * We eventually delegated and all used our different strengths well, making us more efficient. We made reasonable and realistic choices on scope for each release. We communicated well in person and also via text message. 
 
 
 * What could be improved for a future project? 
-
-We would have liked to make more progress especially on the css and the filtering, we think if we started delegating work earlier in the semester we could have gotten further. We could have done more research and potentially looked into tools other than expo go as we found it caused some issues, especially due to its update. 
+* * We would have liked to make more progress especially on the css and the filtering, we think if we started delegating work earlier in the semester we could have gotten further. We could have done more research and potentially looked into tools other than expo go as we found it caused some issues, especially due to its update. 
 
 * What "lessons learned" will you carry forward with you from this experience? 
 
